@@ -74,7 +74,10 @@ def score(cache,source):
     records=[json.loads(s) for s in (OUT/'answers.jsonl').read_text().splitlines()]
     observed={tuple(r['key']):r['raw'] for r in records}
     menus=public_menus(cache)
-    assert len(observed)==len(records)==sum(len(m['questions']) for ms in menus.values() for m in ms)
+    planned = {(name, m['topic'], q) for name, ms in menus.items() for m in ms for q, _ in m['questions']}
+    attempts = [tuple(json.loads(line)) for line in (OUT/'started.jsonl').read_text().splitlines()]
+    assert len(attempts) == len(planned) and set(attempts) == planned
+    assert len(observed) == len(records) and observed.keys() <= planned
     rows=[]
     for name,ms in menus.items():
         if name=='qulac':
@@ -85,10 +88,13 @@ def score(cache,source):
             t=m['topic']
             scores=[]; gold=[]
             valid=0
+            missing=0
             for q,_ in m['questions']:
                 gold.append(float(np.mean(values[t][q])))
                 try:
-                    a=json.loads(observed[name,t,q])
+                    raw = observed.get((name, t, q))
+                    missing += raw is None
+                    a=json.loads(raw) if raw is not None else None
                 except ValueError:
                     a=None
                 if not isinstance(a,list) or len(a)!=4 or not all(type(x) is int and 0<=x<=100 for x in a):
@@ -97,7 +103,7 @@ def score(cache,source):
                 direct,p,good,weak=a
                 valid+=1
                 scores.append([direct,good,p*good+(100-p)*weak])
-            row=dict(dataset=name,topic=t,candidates=len(gold),valid=valid,uniform=np.mean(gold))
+            row=dict(dataset=name,topic=t,candidates=len(gold),valid=valid,missing=missing,uniform=np.mean(gold))
             for col,label in enumerate(('direct','ideal','weighted')):
                 x=np.array(scores)[:,col]
                 top=x==x.max()
