@@ -2,7 +2,23 @@
 
 Рабочая ветка: `main`. Python 3.10+ достаточен для проверок E023/E024; новых модельных генераций они не требуют. Старые эксперименты имеют собственные зависимости и исторические абсолютные пути. Их протоколы, скрипты и исходные результаты сохранены без переписывания.
 
-## Последний эксперимент — E027
+## Ноябрьские эксперименты с ответами
+
+Команды и закреплённые входы для симуляций с рейсами указаны в [отчёте о свежих ответах](research/FRESH_ANSWERS.md) и [проверке последовательных обновлений](research/ONLINE_FLIGHTS.md).
+
+Для пересчёта поисковых оценок нужны Python с NumPy, [исходные данные Qulac и архив оценок](research/QULAC.md), а также каталог `data` из [закреплённой версии ClariQ](https://github.com/aliannejadi/ClariQ/tree/46885a544581a0af8aff0681d29e4971807e2912). В командах ниже `qulac_dir` содержит `qulac.json` и архив под именем `eval.tgz`, а `clariq_data` указывает на каталог `data`.
+
+```bash
+python experiments/qulac_model.py prepare "$qulac_dir"
+python experiments/clariq_model.py prepare "$qulac_dir" "$clariq_data"
+python experiments/question_value_prompt.py score "$qulac_dir" "$clariq_data"
+python experiments/search_policy_summary.py pointwise qulac
+python experiments/search_policy_summary.py pointwise clariq
+```
+
+Шаг `score` использует сохранённые генерации. Для сводки выбора из меню используй те же команды `search_policy_summary.py` с аргументом `menu`.
+
+## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:
 

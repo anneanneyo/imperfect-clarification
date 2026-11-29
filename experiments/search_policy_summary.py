@@ -46,10 +46,17 @@ def pointwise(dataset):
         rows = [r for r in csv.DictReader(f) if r["dataset"] == dataset]
     print("valid candidates", int(column(rows, "valid").sum()), "/", int(column(rows, "candidates").sum()))
     print("empty menus", (column(rows, "valid") == 0).sum())
+    print("interrupted attempts", int(column(rows, "missing").sum()))
+    print("uniform", column(rows, "uniform").mean())
     for rule in ("direct", "ideal", "weighted"):
         print(rule, column(rows, rule).mean(), "tied topics", (column(rows, "ties_" + rule) > 1).sum())
     for rule in ("direct", "ideal", "uniform"):
         print("weighted −", rule, compare(column(rows, "weighted"), column(rows, rule)))
+    complete = [r for r in rows if int(r["missing"]) == 0]
+    if len(complete) < len(rows):
+        for rule in ("direct", "ideal"):
+            print(f"excluding interrupted topics (n={len(complete)}): weighted −", rule,
+                  compare(column(complete, "weighted"), column(complete, rule)))
 
 
 if __name__ == "__main__":
