@@ -34,7 +34,8 @@ def run(cache):
     os.environ['HF_HUB_OFFLINE']='1'
     os.environ['TRANSFORMERS_OFFLINE']='1'
     import mlx.core as mx
-    from mlx_lm import load,generate
+    from mlx_lm import load
+    from mlx_lm.generate import batch_generate
     from mlx_lm.sample_utils import make_sampler
     from run_executor_e027 import sha
     for filename,wanted in json.loads((ROOT/'results/userbench_executor_e027/input_manifest.json').read_text())['model_files'].items():
@@ -50,14 +51,21 @@ def run(cache):
             for q,question in m['questions']:
                 jobs.append(((name,m['topic'],q),m['query'],question))
     with ledger.open('a') as starts,(OUT/'answers.jsonl').open('a') as out:
-        for key,query,question in jobs:
-            if key in started:
-                continue
-            text=json.dumps(dict(initial_query=query,clarifying_question=question),ensure_ascii=False)
-            prompt=tok.apply_chat_template([dict(role='system',content=SYSTEM),dict(role='user',content=text)],tokenize=False,add_generation_prompt=True)
-            starts.write(json.dumps(key)+'\n');starts.flush()
-            raw=generate(model,tok,prompt=tok.encode(prompt,add_special_tokens=False),max_tokens=40,sampler=make_sampler(temp=0),verbose=False)
-            out.write(json.dumps(dict(key=key,raw=raw,prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest()))+'\n')
+        pending = [job for job in jobs if job[0] not in started]
+        for start in range(0, len(pending), 8):
+            batch = pending[start:start + 8]
+            prompts = []
+            for key, query, question in batch:
+                text = json.dumps(dict(initial_query=query, clarifying_question=question), ensure_ascii=False)
+                messages = [dict(role='system', content=SYSTEM), dict(role='user', content=text)]
+                prompts.append(tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True))
+                starts.write(json.dumps(key) + '\n')
+            starts.flush()
+            ids = [tok.encode(prompt, add_special_tokens=False) for prompt in prompts]
+            response = batch_generate(model, tok, ids, max_tokens=40, sampler=make_sampler(temp=0))
+            for (key, _, _), prompt, raw in zip(batch, prompts, response.texts, strict=True):
+                record = dict(key=key, raw=raw, prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest())
+                out.write(json.dumps(record) + '\n')
             out.flush()
             mx.clear_cache()
 
