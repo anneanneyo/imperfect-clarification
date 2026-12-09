@@ -1,0 +1,32 @@
+{
+  "description": "First-question menus. NLP features plus paired, facet-averaged NDCG@10 from the authors’ fixed search system. Raw user replies and documents are excluded.",
+  "sources": {
+    "qulac": {
+      "repository": "https://github.com/aliannejadi/qulac/tree/89d156280b75b2107bec9d719bfcbab76e54ce96",
+      "evaluations": "https://ciir.cs.umass.edu/downloads/qulac/data/ql_evaluations/eval_hist012_dict.tar.gz",
+      "topics": 186,
+      "topic_question_pairs": 2462
+    },
+    "clariq": {
+      "repository": "https://github.com/aliannejadi/ClariQ/tree/46885a544581a0af8aff0681d29e4971807e2912",
+      "split": "39 additional one-facet topics from train/dev, absent from Qulac by topic ID and normalized query",
+      "topics": 39,
+      "topic_question_pairs": 443
+    }
+  },
+  "feature_columns": {
+    "base": "20 columns from experiments/qulac_first_question.py:features after removing the intercept",
+    "extra": [
+      "unigram Jaccard",
+      "bigram Jaccard",
+      "mean word length / 10",
+      "question token repetition rate",
+      "negation marker"
+    ]
+  },
+  "quality_columns": [
+    "without recorded answer",
+    "with recorded answer"
+  ],
+  "snapshot_sha256": "7467797b4eb76c88e1accdd93686ec16b4449507c6784213b9025c0b32797657"
+}
