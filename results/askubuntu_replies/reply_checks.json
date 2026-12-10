@@ -1,0 +1,88 @@
+{
+  "askubuntu_review": {
+    "reviewed": 42,
+    "reviewed_by_stratum": {
+      "uncertainty": 18,
+      "multiple_questions": 24
+    },
+    "reply_effect_by_review_label": {
+      "answered": {
+        "pairs": 18,
+        "without_reply": 0.16666666666666666,
+        "with_reply": 0.2222222222222222,
+        "delta": 0.05555555555555555,
+        "better": 2,
+        "equal": 16,
+        "worse": 0
+      },
+      "partial": {
+        "pairs": 15,
+        "without_reply": 0.20419263352666667,
+        "with_reply": 0.30053339614,
+        "delta": 0.09634076261333333,
+        "better": 3,
+        "equal": 12,
+        "worse": 0
+      },
+      "unclear": {
+        "pairs": 9,
+        "without_reply": 0.09570590179999999,
+        "with_reply": 0.13217116893333333,
+        "delta": 0.03646526713333333,
+        "better": 2,
+        "equal": 6,
+        "worse": 1
+      }
+    },
+    "ranker_delta_on_posts_with_reviewed_partial_reply": {
+      "posts": 15,
+      "groups": 15,
+      "ndcg": {
+        "query_only": 0.17539531690666668,
+        "uniform": 0.33194671795333336,
+        "ridge": 0.34206198357333334,
+        "ridge_bm25": 0.34206198357333334,
+        "oracle": 0.42222222222
+      },
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0
+    }
+  },
+  "qulac_crowdsourced_reply_control": {
+    "unknown": {
+      "topics": 127,
+      "pairs": 312,
+      "without_reply": 0.10754007602825784,
+      "with_reply": 0.13201735066718906,
+      "delta": 0.024477274638931228,
+      "better": 100,
+      "equal": 174,
+      "worse": 38
+    },
+    "uncertain_with_text": {
+      "topics": 69,
+      "pairs": 98,
+      "without_reply": 0.13904857607673027,
+      "with_reply": 0.18959127564769554,
+      "delta": 0.05054269957096527,
+      "better": 45,
+      "equal": 43,
+      "worse": 10
+    },
+    "other": {
+      "topics": 186,
+      "pairs": 9119,
+      "without_reply": 0.11685079891599554,
+      "with_reply": 0.16481955817789234,
+      "delta": 0.04796875926189683,
+      "better": 3090,
+      "equal": 4974,
+      "worse": 1055
+    }
+  }
+}

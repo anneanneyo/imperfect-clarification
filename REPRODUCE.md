@@ -45,6 +45,21 @@ python experiments/same_corpus_retrieval.py --download --verify
 
 Скрипт загружает около 96 МБ в `~/.cache/clarification-research/ambigdocs` и сверяет SHA-256. Индекс строится в памяти. Повторный запуск использует сохранённые входы. `--verify` проверяет сводку и распакованную таблицу на совпадение с сохранёнными результатами. Для записи отдельной копии используй новый каталог через `--output` без `--verify`.
 
+## Записанные ответы из Ask Ubuntu
+
+Для [проверки на Ask Ubuntu](research/ASKUBUNTU_REPLIES.md) нужны Python 3.12, NumPy 2.2.6, SQLite с FTS5 и `bsdtar` с поддержкой 7z. Скачай закреплённый архив (903 МБ) и распакуй два XML во внешний каталог. Скрипт проверяет SHA-256 XML до сборки индекса. В `review_dir` и `raw_dir` используй пути вне репозитория, `review_dir` должен быть новым каталогом.
+
+```bash
+mkdir -p "$raw_dir"
+curl --fail --location 'https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c/askubuntu.com.7z' -o "$raw_dir/askubuntu.com.7z"
+bsdtar -xf "$raw_dir/askubuntu.com.7z" -C "$raw_dir" Posts.xml Comments.xml
+python experiments/askubuntu_replies.py prepare "$raw_dir" "$review_dir"
+python experiments/askubuntu_replies.py score "$review_dir" --verify
+python experiments/recorded_reply_checks.py --askubuntu "$review_dir" --qulac "$qulac_dir"
+```
+
+Для последней команды подготовь меню Qulac по инструкции выше. Команда пересчитывает сводку прочитанных вручную реплик и контроль по архивным оценкам Qulac. Итоги сохранены в `results/askubuntu_replies/reply_checks.json`. Тексты и исходные XML остаются в локальном кеше.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:

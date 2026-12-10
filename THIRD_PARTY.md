@@ -20,6 +20,10 @@ E026 использует эти же 12 отобранных записей E02
 
 Источник — [AmbigDocs](https://huggingface.co/datasets/yoonsanglee/AmbigDocs/tree/19d318a5e6717f63b9b864aa804bc57f69e824df), ревизия `19d318a5e6717f63b9b864aa804bc57f69e824df`, по карточке Apache-2.0. В [статье авторов](https://arxiv.org/abs/2404.12447) описано, как собраны фрагменты Википедии и сгенерированы запросы. Исходные JSON хранятся во внешнем кеше. В Git сохранены числовые результаты отбора, поиска и обучения. Меню вопросов, схема моделирования ответов и оценка выдачи заданы в [протоколе](research/SAME_CORPUS_RETRIEVAL_PROTOCOL.md).
 
+## Ask Ubuntu
+
+Источник — [зеркало архива Stack Exchange от 1 июля 2021 года](https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/blob/main/askubuntu.com.7z), ревизия `0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c`. Права на сообщения описаны в [справке Ask Ubuntu о CC BY-SA](https://askubuntu.com/help/licensing). В работе использованы `Posts.xml` и `Comments.xml`. Тексты, сведения об авторах и поисковый индекс хранятся вне Git. В репозитории сохранены числовые производные результаты, идентификаторы открытых постов и комментариев и метки нашего разбора. [Протокол](research/ASKUBUNTU_REPLIES_PROTOCOL.md).
+
 ## Более ранние этапы
 
 Внешние источники и условия, обнаруженные при аудите: [реестр сред](research/EXTERNAL_ENVIRONMENT_AUDIT_2026-10-27.md), [ClarifyBench](research/CLARIFYBENCH_STATE_PROBE.md), [проверка BAG](research/E010_RESULTS.md), [обзор RegretBench](research/LITERATURE_FOLLOWUP_E010.md). Полные скачанные корпуса и код авторов остаются во внешнем cache. Производные результаты не означают, что все внешние наборы имеют одну лицензию или что весь benchmark воспроизведён.

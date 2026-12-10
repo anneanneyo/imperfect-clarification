@@ -1,0 +1,43 @@
+post,comment,stratum,label,note
+318310,403664,uncertainty,answered,Version and bitness supplied.
+900985,1413238,uncertainty,unclear,Observed console and runlevel are given while the intended target remains unclear.
+44097,48400,uncertainty,answered,The kernel-specific directory is absent.
+1334937,2278229,uncertainty,answered,Shell access through recovery mode is reported.
+1178251,1968019,uncertainty,answered,The player was tried and hung.
+165231,202574,uncertainty,unclear,Automatic recognition is described while the cause remains unknown.
+1174376,1960195,uncertainty,answered,VPN alternatives were tried and their failures are described.
+258395,322523,uncertainty,answered,CPU model and approximate age are supplied.
+1144056,1899679,uncertainty,unclear,The author is unsure whether Windows was reinstalled.
+868945,1345986,uncertainty,unclear,An attempt is confirmed and the intended question remains unsettled.
+868945,1346068,uncertainty,answered,The command returns command-not-found.
+835652,1276793,uncertainty,unclear,Prior-version behavior and live-USB detection are both unresolved.
+914422,1440428,uncertainty,unclear,The text does not state whether the key sequence worked.
+612194,861744,uncertainty,unclear,The author asks what the tool is and reports spontaneous recovery.
+918450,1449209,uncertainty,partial,Disk type and installation mode are supplied while ACPI status remains unclear.
+1074800,1764913,uncertainty,partial,Laptop is confirmed and the result of testing without the receiver is pending.
+908684,1428146,uncertainty,unclear,The boot option type remains undetermined.
+745087,1109218,uncertainty,answered,The exact kernel version is supplied.
+920608,1453706,multiple_questions,answered,TTY switch fails and there is no indicator light to test.
+594951,828326,multiple_questions,unclear,A fix is reported without the results of either requested network test.
+1249973,2109274,multiple_questions,answered,Startup and access commands are given.
+708915,1042375,multiple_questions,partial,Directory content and missing archive are explained while the working directory is unclear.
+1144056,1900298,multiple_questions,partial,Laptop and graphics models are supplied while BIOS currency is unknown.
+800315,1207058,multiple_questions,answered,The requested option is selected.
+662684,955031,multiple_questions,partial,Installation procedure is described while versions and driver source remain unclear.
+761449,1136843,multiple_questions,answered,The author confirms that the same issue persists.
+1249973,2109495,multiple_questions,partial,Sudo is unnecessary because the session is root while the MySQL password remains unclear.
+872297,1353005,multiple_questions,answered,The suggested fix is reported to work.
+518851,704907,multiple_questions,partial,Headphones work on other devices while the live-USB result is absent.
+820864,1245227,multiple_questions,answered,Theme source and approximate Compiz version are supplied.
+552339,757238,multiple_questions,partial,Connection context is supplied while the address type is unstated in the text.
+900985,1413243,multiple_questions,partial,The init command result is supplied while whether the TTY alone suffices remains unclear.
+1270871,2152358,multiple_questions,partial,Dolphin settings are confirmed while Filelight settings remain unresolved.
+158963,193280,multiple_questions,answered,Only Open and Format are available on the phantom icons.
+636173,910337,multiple_questions,partial,Absence of the port is confirmed while the other-computer boot test is missing.
+1233200,2076187,multiple_questions,partial,VirtualBox is confirmed while the package installation is unresolved.
+1293246,2196241,multiple_questions,partial,Folder names are described while the script requirement is unanswered.
+939358,1490174,multiple_questions,partial,CPU is identified while BIOS and several other requested checks remain unknown.
+694139,1014527,multiple_questions,answered,The desired software scope is corrected to include eclim.
+403250,517561,multiple_questions,partial,The boot observation is given while Secure Boot status remains uncertain.
+1023899,1663205,multiple_questions,answered,The desired operation is continuous synchronization.
+1160425,1932680,multiple_questions,answered,The crash symptoms are described.
