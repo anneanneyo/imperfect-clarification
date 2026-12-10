@@ -1,0 +1,174 @@
+{
+  "reviewed": 232,
+  "by_stratum": {
+    "short_unknown": 32,
+    "uncertainty": 80,
+    "compound": 120
+  },
+  "by_label": {
+    "answered": {
+      "by_site": {
+        "unix.stackexchange.com": 48,
+        "superuser.com": 52
+      },
+      "retrieval_with_fixed_question": {
+        "pairs": 100,
+        "without_reply": 0.25554912778600003,
+        "with_reply": 0.22441798752300002,
+        "delta": -0.031131140263,
+        "better": 5,
+        "equal": 84,
+        "worse": 11
+      },
+      "question_selection": {
+        "posts": 100,
+        "groups": 100,
+        "ndcg": {
+          "query_only": 0.222876362845,
+          "uniform": 0.24962298244499997,
+          "ridge": 0.267652645712,
+          "ridge_bm25": 0.276020909348,
+          "oracle": 0.323849880612
+        },
+        "delta": 0.008368263636,
+        "ci95": [
+          -0.027667790087000002,
+          0.04654770379339999
+        ],
+        "better": 7,
+        "worse": 6
+      }
+    },
+    "partial": {
+      "by_site": {
+        "unix.stackexchange.com": 26,
+        "superuser.com": 34
+      },
+      "retrieval_with_fixed_question": {
+        "pairs": 60,
+        "without_reply": 0.21424487916000004,
+        "with_reply": 0.26896368537166665,
+        "delta": 0.054718806211666665,
+        "better": 7,
+        "equal": 46,
+        "worse": 7
+      },
+      "question_selection": {
+        "posts": 60,
+        "groups": 60,
+        "ndcg": {
+          "query_only": 0.185193879255,
+          "uniform": 0.26352051991166664,
+          "ridge": 0.276775578945,
+          "ridge_bm25": 0.28800749677,
+          "oracle": 0.3649976524416667
+        },
+        "delta": 0.011231917825000002,
+        "ci95": [
+          -0.05478333802308334,
+          0.07997362503016664
+        ],
+        "better": 6,
+        "worse": 5
+      }
+    },
+    "unclear": {
+      "by_site": {
+        "unix.stackexchange.com": 17,
+        "superuser.com": 16
+      },
+      "retrieval_with_fixed_question": {
+        "pairs": 33,
+        "without_reply": 0.26737775208787884,
+        "with_reply": 0.31239487690303036,
+        "delta": 0.045017124815151514,
+        "better": 4,
+        "equal": 29,
+        "worse": 0
+      },
+      "question_selection": {
+        "posts": 33,
+        "groups": 33,
+        "ndcg": {
+          "query_only": 0.29978149275151517,
+          "uniform": 0.33783353089393936,
+          "ridge": 0.30886472925151515,
+          "ridge_bm25": 0.35641998506666667,
+          "oracle": 0.40432174141212124
+        },
+        "delta": 0.04755525581515151,
+        "ci95": [
+          0.0,
+          0.12541354193333332
+        ],
+        "better": 2,
+        "worse": 0
+      }
+    },
+    "unknown": {
+      "by_site": {
+        "unix.stackexchange.com": 21,
+        "superuser.com": 18
+      },
+      "retrieval_with_fixed_question": {
+        "pairs": 39,
+        "without_reply": 0.3867264046461539,
+        "with_reply": 0.37676459632051285,
+        "delta": -0.00996180832564102,
+        "better": 2,
+        "equal": 33,
+        "worse": 4
+      },
+      "question_selection": {
+        "posts": 39,
+        "groups": 39,
+        "ndcg": {
+          "query_only": 0.38296400152820514,
+          "uniform": 0.3860611114051282,
+          "ridge": 0.39514286722051284,
+          "ridge_bm25": 0.4459689554051282,
+          "oracle": 0.48307664512307685
+        },
+        "delta": 0.050826088184615384,
+        "ci95": [
+          0.0,
+          0.11065955292307691
+        ],
+        "better": 5,
+        "worse": 1
+      }
+    }
+  },
+  "bare_unknown": {
+    "by_site": {
+      "superuser.com": 1
+    },
+    "retrieval_with_fixed_question": {
+      "pairs": 1,
+      "without_reply": 0.0,
+      "with_reply": 0.0,
+      "delta": 0.0,
+      "better": 0,
+      "equal": 1,
+      "worse": 0
+    },
+    "question_selection": {
+      "posts": 1,
+      "groups": 1,
+      "ndcg": {
+        "query_only": 0.0,
+        "uniform": 0.0,
+        "ridge": 0.0,
+        "ridge_bm25": 0.0,
+        "oracle": 0.0
+      },
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0
+    }
+  }
+}

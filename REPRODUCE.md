@@ -60,6 +60,28 @@ python experiments/recorded_reply_checks.py --askubuntu "$review_dir" --qulac "$
 
 Для последней команды подготовь меню Qulac по инструкции выше. Команда пересчитывает сводку прочитанных вручную реплик и контроль по архивным оценкам Qulac. Итоги сохранены в `results/askubuntu_replies/reply_checks.json`. Тексты и исходные XML остаются в локальном кеше.
 
+## Super User и Unix & Linux
+
+Для [проверки на двух форумах](research/FORUM_REPLIES.md) нужны Python 3.12, NumPy 2.2.6, SQLite с FTS5 и `bsdtar` с поддержкой 7z. Оба архива занимают около 1,61 ГБ, распакованные XML — несколько гигабайт. `forum_cache` указывает на каталог вне Git.
+
+```bash
+mkdir -p "$forum_cache"
+revision=0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c
+for forum in superuser.com unix.stackexchange.com; do
+  mkdir -p "$forum_cache/$forum-xml"
+  curl --fail --location --continue-at - \
+    "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/$revision/$forum.7z" \
+    -o "$forum_cache/$forum.7z"
+  bsdtar -xf "$forum_cache/$forum.7z" -C "$forum_cache/$forum-xml" Posts.xml Comments.xml PostHistory.xml
+  python experiments/forum_replies.py prepare "$forum" "$forum_cache/$forum.7z" \
+    "$forum_cache/$forum-xml" "$forum_cache/$forum"
+done
+python experiments/forum_replies.py score "$forum_cache" --verify
+python experiments/forum_replies.py review "$forum_cache" | cmp - results/forum_replies/review_summary.json
+```
+
+Для раздельного пересчёта поиска запусти `python experiments/forum_replies.py measure "$forum_cache" "$forum"` для каждого сайта, затем `score "$forum_cache" --use-cache --verify`. При подготовке проверяется архив, а хеши извлечённых XML записываются в сводку. Команда `review` пересчитывает результаты по сохранённой разметке.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:

@@ -24,6 +24,8 @@ E026 использует эти же 12 отобранных записей E02
 
 Источник — [зеркало архива Stack Exchange от 1 июля 2021 года](https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/blob/main/askubuntu.com.7z), ревизия `0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c`. Права на сообщения описаны в [справке Ask Ubuntu о CC BY-SA](https://askubuntu.com/help/licensing). В работе использованы `Posts.xml` и `Comments.xml`. Тексты, сведения об авторах и поисковый индекс хранятся вне Git. В репозитории сохранены числовые производные результаты, идентификаторы открытых постов и комментариев и метки нашего разбора. [Протокол](research/ASKUBUNTU_REPLIES_PROTOCOL.md).
 
+В [следующей проверке](research/FORUM_REPLIES_PROTOCOL.md) использованы Super User и Unix & Linux из [того же снимка](https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml). Для восстановления текста до уточнения добавлен `PostHistory.xml`. Исходные XML и тексты комментариев хранятся вне Git.
+
 ## Более ранние этапы
 
 Внешние источники и условия, обнаруженные при аудите: [реестр сред](research/EXTERNAL_ENVIRONMENT_AUDIT_2026-10-27.md), [ClarifyBench](research/CLARIFYBENCH_STATE_PROBE.md), [проверка BAG](research/E010_RESULTS.md), [обзор RegretBench](research/LITERATURE_FOLLOWUP_E010.md). Полные скачанные корпуса и код авторов остаются во внешнем cache. Производные результаты не означают, что все внешние наборы имеют одну лицензию или что весь benchmark воспроизведён.
