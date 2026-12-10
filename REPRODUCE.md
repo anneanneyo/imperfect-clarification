@@ -34,6 +34,17 @@ python experiments/search_policy_summary.py pointwise clariq
 
 Оценки ridge воспроизводятся из сжатого числового снимка. Команды для пересчёта, восстановления локального индекса и проверки архива авторов Qulac приведены в [отчёте](research/PRELIMINARY_RETRIEVAL.md#повторение).
 
+## Одна выдача и один корпус
+
+Для [проверки на AmbigDocs](research/SAME_CORPUS_RETRIEVAL.md) нужен Python 3.12, NumPy 2.2.6 и SQLite с FTS5. Расчёт проведён на SQLite 3.53.1. Из корня репозитория в отдельном окружении:
+
+```bash
+python -m pip install numpy==2.2.6
+python experiments/same_corpus_retrieval.py --download --verify
+```
+
+Скрипт загружает около 96 МБ в `~/.cache/clarification-research/ambigdocs` и сверяет SHA-256. Индекс строится в памяти. Повторный запуск использует сохранённые входы. `--verify` проверяет сводку и распакованную таблицу на совпадение с сохранёнными результатами. Для записи отдельной копии используй новый каталог через `--output` без `--verify`.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:
