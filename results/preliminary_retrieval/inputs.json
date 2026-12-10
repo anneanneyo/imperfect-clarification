@@ -1,0 +1,14 @@
+{
+  "dump_file": "simplewiki-20261201-pages-articles.xml.bz2",
+  "dump_bytes": 362253974,
+  "dump_sha256": "64be068bb8894bfbfce3bd386d0b90788a5c823a0ad130503f927b83997f7b78",
+  "articles": 286945,
+  "sqlite_version": "3.53.1",
+  "dump_url": "https://dumps.wikimedia.org/simplewiki/20261201/simplewiki-20261201-pages-articles.xml.bz2",
+  "files": {
+    "qulac_public_menus_v1.json": "e073496265902fdf10c1c478b64acfbca6087608b6f56809ff83b2434dadb84b",
+    "clariq_public_menus_v1.json": "993903c09b7d5e012e230d90a01bf39d7690e77c155ddf977ecabbcf284fbc13",
+    "menus.npz": "7467797b4eb76c88e1accdd93686ec16b4449507c6784213b9025c0b32797657",
+    "features.csv.gz": "4f20bbe2df4ffb26734ae3dfe3638a2186e3c68df387e12e923fe4b2b41cdac2"
+  }
+}

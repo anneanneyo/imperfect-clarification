@@ -1,0 +1,48 @@
+{
+  "qulac": {
+    "topics": 186,
+    "candidates": 2462,
+    "candidates_with_hits": 2462,
+    "ndcg": {
+      "uniform": 0.14815741292481102,
+      "original_ridge": 0.1646711946621685,
+      "text": 0.1671281617001365,
+      "retrieval": 0.16184750847872267,
+      "text_retrieval": 0.16076570215608482,
+      "oracle": 0.2452165287791065
+    },
+    "text_retrieval_minus_text": -0.006362459544051655,
+    "paired_ci95": [
+      -0.016815278459764892,
+      0.0038136490505070336
+    ],
+    "signs": {
+      "tie": 128,
+      "better": 26,
+      "worse": 32
+    }
+  },
+  "clariq": {
+    "topics": 39,
+    "candidates": 443,
+    "candidates_with_hits": 443,
+    "ndcg": {
+      "uniform": 0.09747331502075425,
+      "original_ridge": 0.09314878668270399,
+      "text": 0.08825962989308168,
+      "retrieval": 0.12508225024752326,
+      "text_retrieval": 0.10415575730065743,
+      "oracle": 0.20009494467100825
+    },
+    "text_retrieval_minus_text": 0.015896127407575737,
+    "paired_ci95": [
+      -0.0037590702361089867,
+      0.040984322177135636
+    ],
+    "signs": {
+      "tie": 24,
+      "worse": 4,
+      "better": 11
+    }
+  }
+}

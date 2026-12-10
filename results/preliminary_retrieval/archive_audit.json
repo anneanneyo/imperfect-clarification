@@ -1,0 +1,28 @@
+{
+  "archive": "https://ciir.cs.umass.edu/downloads/qulac/data/bert_qpp_features/bert_qpp_dict.tar.gz",
+  "prefix_bytes": 100663296,
+  "prefix_sha256": "3eddb586940d50c0709cf17765cb19a4fa8cfafc5d25f3193d53a89cad58223a",
+  "uncompressed_member_bytes": 3531592254,
+  "first_history_key": "1-1-2-1-1",
+  "topics": 186,
+  "topic_question_pairs": 2462,
+  "topic_facet_question_rows": 9529,
+  "score_length_counts": {
+    "200": 9529
+  },
+  "answer_flag_counts": {
+    "1": 9529
+  },
+  "multi_facet_pairs": 2442,
+  "facet_dependent_pairs": 2436,
+  "facet_invariant_pairs": 26,
+  "example": {
+    "topic": 1,
+    "question": 1,
+    "first_document_score_by_facet": {
+      "1": -5.839558198204004,
+      "2": -5.78046333773574,
+      "3": -5.575464090011229
+    }
+  }
+}
