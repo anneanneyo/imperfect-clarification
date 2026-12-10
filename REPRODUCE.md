@@ -82,6 +82,24 @@ python experiments/forum_replies.py review "$forum_cache" | cmp - results/forum_
 
 Для раздельного пересчёта поиска запусти `python experiments/forum_replies.py measure "$forum_cache" "$forum"` для каждого сайта, затем `score "$forum_cache" --use-cache --verify`. При подготовке проверяется архив, а хеши извлечённых XML записываются в сводку. Команда `review` пересчитывает результаты по сохранённой разметке.
 
+## Перенос между форумами
+
+Для [проверки переноса](research/FORUM_TRANSFER.md) нужны сохранённые `measurements.json.gz` для Super User и Unix & Linux, рассчитанные командой `measure` из предыдущего раздела. Добавь Ask Different в тот же внешний `forum_cache`.
+
+```bash
+mkdir -p "$forum_cache/apple-xml"
+curl --fail --location --continue-at - \
+  'https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c/apple.stackexchange.com.7z' \
+  -o "$forum_cache/apple.stackexchange.com.7z"
+bsdtar -xf "$forum_cache/apple.stackexchange.com.7z" -C "$forum_cache/apple-xml" Posts.xml Comments.xml PostHistory.xml
+python experiments/forum_transfer.py prepare "$forum_cache/apple.stackexchange.com.7z" \
+  "$forum_cache/apple-xml" "$forum_cache"
+python experiments/forum_transfer.py measure "$forum_cache"
+python experiments/forum_transfer.py score "$forum_cache" --verify
+```
+
+Последняя команда переобучает ridge в каждом направлении и сверяет веса, сводку и таблицу по веткам. Архив Ask Different занимает около 247 МБ. Для повторного расчёта переноса достаточно сохранённых измерений трёх сайтов.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:

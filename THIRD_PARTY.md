@@ -26,6 +26,8 @@ E026 использует эти же 12 отобранных записей E02
 
 В [следующей проверке](research/FORUM_REPLIES_PROTOCOL.md) использованы Super User и Unix & Linux из [того же снимка](https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml). Для восстановления текста до уточнения добавлен `PostHistory.xml`. Исходные XML и тексты комментариев хранятся вне Git.
 
+В [проверке переноса](research/FORUM_TRANSFER_PROTOCOL.md) добавлен Ask Different из того же снимка. Точные хеши архива и XML записаны в сводке нового расчёта.
+
 ## Более ранние этапы
 
 Внешние источники и условия, обнаруженные при аудите: [реестр сред](research/EXTERNAL_ENVIRONMENT_AUDIT_2026-10-27.md), [ClarifyBench](research/CLARIFYBENCH_STATE_PROBE.md), [проверка BAG](research/E010_RESULTS.md), [обзор RegretBench](research/LITERATURE_FOLLOWUP_E010.md). Полные скачанные корпуса и код авторов остаются во внешнем cache. Производные результаты не означают, что все внешние наборы имеют одну лицензию или что весь benchmark воспроизведён.
