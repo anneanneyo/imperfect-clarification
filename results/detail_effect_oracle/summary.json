@@ -1,0 +1,281 @@
+{
+  "posts": 48,
+  "replies": 111,
+  "full_reply": {
+    "means": {
+      "direct": 0.2829929350596283,
+      "learned_effect": 0.2767214768166287,
+      "known_label_predicted_effect": 0.2767214768166287,
+      "known_effect_with_probability": 0.27914845332599764,
+      "known_effect": 0.27914845332599764,
+      "known_before": 0.28626009625757776,
+      "known_before_and_effect": 0.2983682536722732,
+      "best_full": 0.3042853396177374
+    },
+    "vs_direct": {
+      "learned_effect": {
+        "delta": -0.006271458242999608,
+        "ci95": [
+          -0.018814374728998825,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_label_predicted_effect": {
+        "delta": -0.006271458242999608,
+        "ci95": [
+          -0.018814374728998825,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_effect_with_probability": {
+        "delta": -0.003844481733630651,
+        "ci95": [
+          -0.011533445200891952,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_effect": {
+        "delta": -0.003844481733630651,
+        "ci95": [
+          -0.011533445200891952,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_before": {
+        "delta": 0.003267161197949437,
+        "ci95": [
+          -0.023880640555929464,
+          0.029184884166653418
+        ],
+        "better": 4,
+        "worse": 2,
+        "equal": 42
+      },
+      "known_before_and_effect": {
+        "delta": 0.015375318612644929,
+        "ci95": [
+          0.001398799183127798,
+          0.03563939400441788
+        ],
+        "better": 4,
+        "worse": 0,
+        "equal": 44
+      },
+      "best_full": {
+        "delta": 0.021292404558109105,
+        "ci95": [
+          0.001398799183127798,
+          0.04724519085394276
+        ],
+        "better": 4,
+        "worse": 0,
+        "equal": 44
+      }
+    },
+    "effect_only_vs_learned": {
+      "delta": 0.0024269765093689576,
+      "ci95": [
+        -0.011533445200891952,
+        0.018814374728998825
+      ],
+      "better": 1,
+      "worse": 1,
+      "equal": 46
+    },
+    "measured_vs_predicted_with_known_label": {
+      "delta": 0.0024269765093689576,
+      "ci95": [
+        -0.011533445200891952,
+        0.018814374728998825
+      ],
+      "better": 1,
+      "worse": 1,
+      "equal": 46
+    },
+    "remove_probability": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "equal": 48
+    },
+    "replace_predicted_before": {
+      "delta": 0.01921980034627558,
+      "ci95": [
+        0.0034714033949613276,
+        0.04021147821434828
+      ],
+      "better": 5,
+      "worse": 0,
+      "equal": 43
+    },
+    "effect_with_known_before": {
+      "delta": 0.012108157414695493,
+      "ci95": [
+        0.0,
+        0.03318874312258668
+      ],
+      "better": 2,
+      "worse": 0,
+      "equal": 46
+    }
+  },
+  "detail_only": {
+    "means": {
+      "direct": 0.29785553683999844,
+      "learned_effect": 0.28743887017333175,
+      "known_label_predicted_effect": 0.28743887017333175,
+      "known_effect_with_probability": 0.2912833519069624,
+      "known_effect": 0.2912833519069624,
+      "known_before": 0.2980509323493817,
+      "known_before_and_effect": 0.31030945310909536,
+      "best_full": 0.31030945310909536
+    },
+    "vs_direct": {
+      "learned_effect": {
+        "delta": -0.010416666666666666,
+        "ci95": [
+          -0.03125,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_label_predicted_effect": {
+        "delta": -0.010416666666666666,
+        "ci95": [
+          -0.03125,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_effect_with_probability": {
+        "delta": -0.006572184933036016,
+        "ci95": [
+          -0.019716554799108048,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_effect": {
+        "delta": -0.006572184933036016,
+        "ci95": [
+          -0.019716554799108048,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "equal": 47
+      },
+      "known_before": {
+        "delta": 0.00019539550938325648,
+        "ci95": [
+          -0.02672188937020381,
+          0.02563736462422896
+        ],
+        "better": 2,
+        "worse": 2,
+        "equal": 44
+      },
+      "known_before_and_effect": {
+        "delta": 0.012453916269096954,
+        "ci95": [
+          0.0,
+          0.03296726602224686
+        ],
+        "better": 2,
+        "worse": 0,
+        "equal": 46
+      },
+      "best_full": {
+        "delta": 0.012453916269096954,
+        "ci95": [
+          0.0,
+          0.03296726602224686
+        ],
+        "better": 2,
+        "worse": 0,
+        "equal": 46
+      }
+    },
+    "effect_only_vs_learned": {
+      "delta": 0.003844481733630651,
+      "ci95": [
+        -0.019716554799108048,
+        0.03125
+      ],
+      "better": 1,
+      "worse": 1,
+      "equal": 46
+    },
+    "measured_vs_predicted_with_known_label": {
+      "delta": 0.003844481733630651,
+      "ci95": [
+        -0.019716554799108048,
+        0.03125
+      ],
+      "better": 1,
+      "worse": 1,
+      "equal": 46
+    },
+    "remove_probability": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "equal": 48
+    },
+    "replace_predicted_before": {
+      "delta": 0.01902610120213297,
+      "ci95": [
+        0.0,
+        0.042447662151536426
+      ],
+      "better": 3,
+      "worse": 0,
+      "equal": 45
+    },
+    "effect_with_known_before": {
+      "delta": 0.012258520759713697,
+      "ci95": [
+        0.0,
+        0.03348946981262308
+      ],
+      "better": 2,
+      "worse": 0,
+      "equal": 46
+    }
+  },
+  "switches_direct": {
+    "learned_effect": 10,
+    "known_label_predicted_effect": 12,
+    "known_effect_with_probability": 6,
+    "known_effect": 7,
+    "known_before": 41,
+    "known_before_and_effect": 40,
+    "best_full": 40
+  }
+}

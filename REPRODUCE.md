@@ -173,6 +173,14 @@ python experiments/detail_effect.py score "$forum_cache" --verify
 
 Для просмотра исходных пар и номеров слов до разметки есть команда `python experiments/detail_effect.py review "$forum_cache" test`. Записанные метки сохранены в `results/detail_effect/labels.csv`.
 
+### Проверка с известным эффектом детали
+
+[Проверка](research/DETAIL_EFFECT_ORACLE.md) использует сохранённые результаты предыдущего сравнения и закешированные измерения Server Fault и Cross Validated. Она восстанавливает прежние решения и проверяет подстановку измеренного эффекта и исходной выдачи.
+
+```bash
+python experiments/detail_effect_oracle.py "$forum_cache" --verify
+```
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:
