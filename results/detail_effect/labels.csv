@@ -1,0 +1,176 @@
+site,post,comment,split,label,detail_words
+unix.stackexchange.com,144106,232292,train,detail,1 2 3 4 5 7
+unix.stackexchange.com,498879,918821,train,none,
+superuser.com,1486424,2242244,train,detail,3 4 5
+unix.stackexchange.com,315750,554977,train,detail,1 2
+unix.stackexchange.com,472178,862060,train,detail,1 2 3
+superuser.com,686521,871171,train,detail,1 3 4 5 6 7
+unix.stackexchange.com,522596,966304,train,none,
+unix.stackexchange.com,545629,1012965,train,detail,4
+superuser.com,1501538,2267401,train,detail,1 2 3 4 5 7 8 9
+unix.stackexchange.com,586795,1095548,train,detail,1 2 4 5 6 7
+superuser.com,1104362,1570201,train,detail,1 2
+superuser.com,1371546,2064870,train,detail,1 3 4 5 8
+unix.stackexchange.com,508002,938512,train,detail,2 3 5 6 7
+unix.stackexchange.com,223189,379309,train,none,
+unix.stackexchange.com,236069,403912,train,detail,1 3 4 5 6 7 8
+superuser.com,327816,354949,train,detail,1 2 3 4 5
+unix.stackexchange.com,458070,832493,train,none,
+superuser.com,1564466,2445513,train,detail,4
+unix.stackexchange.com,212176,359492,train,detail,1 5 6 7
+superuser.com,419306,479359,train,none,
+superuser.com,1367411,2056993,train,detail,7 8 9 10
+superuser.com,748749,966546,train,detail,1 2 4 5
+unix.stackexchange.com,169192,278719,train,detail,1 2
+unix.stackexchange.com,389405,694075,train,detail,2
+superuser.com,547591,664898,train,detail,4 5 6 7
+unix.stackexchange.com,522596,966190,train,none,
+superuser.com,667253,843202,train,detail,1 4 5 6 7 8 9 10
+superuser.com,997493,1378127,train,detail,2 6 7
+superuser.com,1137077,1634552,train,detail,
+unix.stackexchange.com,649700,1218677,train,detail,1 2 3
+superuser.com,1046108,1464819,train,detail,1 2 3 4
+unix.stackexchange.com,591250,1102542,train,detail,1 4
+superuser.com,703744,900610,train,detail,2 3 4 6
+superuser.com,1071960,1511225,train,none,
+superuser.com,1089630,1542979,train,detail,1 2 3 4 5
+unix.stackexchange.com,378585,673704,train,detail,1 2 3 4 5 6 7 8
+superuser.com,894450,1197257,train,detail,1 2 3 4 5 7 8
+superuser.com,1420865,2144812,train,detail,1 2 3 4 5 6
+superuser.com,1280225,1890953,train,detail,4 5 6 7
+unix.stackexchange.com,185384,309298,train,detail,6 8 9
+superuser.com,972710,1333494,train,detail,1 2 3 4 5 6 7 8
+superuser.com,998949,1380424,train,detail,1 2 3
+superuser.com,819933,1074602,train,detail,2 5 6
+unix.stackexchange.com,244965,420759,train,detail,2 3 4 5 6 7
+unix.stackexchange.com,277716,482714,train,detail,2 5
+unix.stackexchange.com,301680,529532,train,detail,3 4 5
+superuser.com,663786,838432,train,none,
+superuser.com,632455,789321,train,detail,5 6
+unix.stackexchange.com,57730,79638,train,detail,1 2 3 4 5 6 7 8 9
+unix.stackexchange.com,124152,197292,train,detail,1 2 5
+unix.stackexchange.com,370738,659204,train,detail,1 2 4 5
+unix.stackexchange.com,319586,561677,train,detail,4 5 6
+unix.stackexchange.com,439985,795892,train,detail,2 5 6 7
+unix.stackexchange.com,13767,18431,train,detail,2 3 4 5
+unix.stackexchange.com,632989,1184954,train,detail,4 5 6 7 8 9 10
+superuser.com,686521,871154,train,detail,2 3 4 8
+superuser.com,1084452,1536074,train,detail,1 2 3 4 5
+superuser.com,1282113,1895228,train,detail,2 3
+superuser.com,1500928,2266375,train,detail,2 3 4
+unix.stackexchange.com,384257,683416,train,none,
+superuser.com,609312,753621,train,detail,1 3 4 5
+unix.stackexchange.com,390269,695403,train,detail,1 2 3 4 5 6 8 9 10
+superuser.com,1096729,1555765,train,detail,
+unix.stackexchange.com,490431,899505,train,detail,5 6 7 8
+stats.stackexchange.com,424529,792325,test,detail,5 6 7 9 10
+serverfault.com,613004,732437,test,detail,3 4
+stats.stackexchange.com,173715,328252,test,detail,1 2 3 4
+stats.stackexchange.com,173715,328261,test,detail,5 6
+stats.stackexchange.com,332713,630488,test,detail,1 2 3 4 5
+serverfault.com,466464,515211,test,detail,5
+serverfault.com,728717,908020,test,detail,1 2 3 4 5 6 7 8
+serverfault.com,334682,329269,test,none,
+serverfault.com,674927,827121,test,detail,1 4 5 6 7 8 9
+stats.stackexchange.com,125804,239937,test,detail,3 4 5 6 7 8
+stats.stackexchange.com,338426,639604,test,detail,2
+stats.stackexchange.com,317691,603425,test,detail,2 3 4 5 6 7
+stats.stackexchange.com,75020,146385,test,detail,1 2 3 4
+stats.stackexchange.com,385034,722965,test,detail,4
+serverfault.com,460302,506081,test,detail,2 3 4
+stats.stackexchange.com,106191,205433,test,none,
+serverfault.com,466464,515224,test,detail,
+stats.stackexchange.com,385034,722956,test,none,
+serverfault.com,362241,365569,test,detail,1 5 7 8
+serverfault.com,686286,845078,test,detail,5 6 8 9
+stats.stackexchange.com,173715,328254,test,detail,3 4 5
+stats.stackexchange.com,355260,684391,test,detail,1 5
+stats.stackexchange.com,65687,126862,test,detail,2 3 4
+serverfault.com,107330,90081,test,detail,1
+serverfault.com,192952,169588,test,detail,5 6 7 8
+stats.stackexchange.com,424529,792344,test,detail,1 2 3 5 6 7 8 9
+serverfault.com,192952,169596,test,detail,2 4 5 6 7 8
+stats.stackexchange.com,355260,684487,test,none,
+stats.stackexchange.com,197345,374749,test,detail,3 4 5 7 8 9
+stats.stackexchange.com,121662,231922,test,detail,4 5 6 7
+serverfault.com,575947,672169,test,detail,4 5 7
+stats.stackexchange.com,47190,91609,test,detail,2 3 4 6 7
+serverfault.com,674927,827046,test,detail,3 4 5
+serverfault.com,777277,981054,test,detail,1 2 3 4 5 6
+serverfault.com,1006010,1307640,test,detail,2 3 4 5 6 7 8
+serverfault.com,589924,695369,test,detail,4 5 6 7 8 9
+serverfault.com,704415,872185,test,detail,1 2 3 5 6 7 8 9 10
+stats.stackexchange.com,355260,684502,test,detail,1 2 3 4 5 6 7
+stats.stackexchange.com,125804,239997,test,none,
+serverfault.com,710398,881281,test,detail,1 2 3 4
+stats.stackexchange.com,338426,639594,test,none,
+stats.stackexchange.com,12900,22400,test,none,
+stats.stackexchange.com,485918,897663,test,detail,1 2 3 4 5 6
+stats.stackexchange.com,232886,441891,test,detail,6 7
+serverfault.com,710398,881275,test,detail,1 2 3 4 5 7
+stats.stackexchange.com,232886,441883,test,detail,1 4 5 7 8 9
+serverfault.com,107330,90035,test,detail,1 2 3 4 5 6
+serverfault.com,204770,181673,test,none,
+serverfault.com,1006010,1307527,test,none,
+serverfault.com,674786,827092,test,detail,1 2 3 4 6 7 8
+serverfault.com,512160,578571,test,none,
+serverfault.com,686286,845105,test,detail,6 7 8 9
+stats.stackexchange.com,278052,533652,test,detail,1 2 3 4
+serverfault.com,334682,333598,test,detail,1 3 4 5
+stats.stackexchange.com,423303,790133,test,detail,1 2 3 4 5
+stats.stackexchange.com,106191,205441,test,none,
+serverfault.com,512160,578589,test,detail,3 4 5 6
+serverfault.com,673120,823967,test,detail,1 2
+serverfault.com,728717,908039,test,detail,2 3 4 5 6 7
+stats.stackexchange.com,121662,231916,test,detail,5 6 7 8 9 10
+serverfault.com,777277,981039,test,detail,
+serverfault.com,589924,695374,test,detail,3 4 5 6 7 8 9 10
+serverfault.com,298087,283233,test,detail,1 2 3
+stats.stackexchange.com,47190,91607,test,none,
+stats.stackexchange.com,173715,328270,test,detail,5 6
+serverfault.com,613004,732639,test,detail,2 6 7 9
+serverfault.com,673120,823970,test,detail,2 3 4
+serverfault.com,362241,365643,test,detail,2 3 5 6 8 9
+serverfault.com,8974,6382,test,detail,
+stats.stackexchange.com,65687,126866,test,detail,1 2 3 4 5 6 7 8
+stats.stackexchange.com,207460,394453,test,detail,4 5 6 7
+serverfault.com,460302,506409,test,none,
+serverfault.com,674786,827026,test,detail,2 3 4 5 6 7 8 9
+stats.stackexchange.com,355260,727698,test,detail,1 2 3 4 5 6 7 8 9
+serverfault.com,674927,827085,test,detail,1 2 3 4 6 7
+stats.stackexchange.com,387975,729824,test,detail,4 5 6 7 8
+serverfault.com,575947,672166,test,detail,
+serverfault.com,941047,1222277,test,detail,1 3 4 5 6
+serverfault.com,8974,6321,test,detail,1 3 4
+serverfault.com,704415,872178,test,detail,1
+stats.stackexchange.com,355260,726133,test,detail,2 3 4 5 6 7 9 10
+stats.stackexchange.com,288623,551692,test,detail,4 5 6
+stats.stackexchange.com,207460,394408,test,detail,1
+stats.stackexchange.com,423303,790107,test,detail,3 4 5 6 7 9
+stats.stackexchange.com,485918,897320,test,detail,3 4
+stats.stackexchange.com,68219,131930,test,detail,1 2 3 4 5 6
+serverfault.com,747052,936214,test,detail,1 2 3 4 6 7 8
+serverfault.com,704415,872207,test,detail,1 2 3 4 5 6 7
+stats.stackexchange.com,332713,630484,test,none,
+stats.stackexchange.com,278052,533367,test,detail,3 4 5 6
+stats.stackexchange.com,50028,97808,test,detail,2 5 6
+stats.stackexchange.com,197345,374758,test,detail,
+serverfault.com,298087,283229,test,detail,2 3 4 5 6 7 8
+stats.stackexchange.com,68219,131867,test,detail,1 4 5 6 8
+stats.stackexchange.com,332713,630480,test,none,
+stats.stackexchange.com,12900,22428,test,none,
+stats.stackexchange.com,106191,205420,test,detail,1 3 4 5 6 7 8
+stats.stackexchange.com,387975,728753,test,detail,2 3 4 5
+stats.stackexchange.com,75020,146392,test,detail,1 2
+stats.stackexchange.com,317691,603416,test,none,
+serverfault.com,941047,1222307,test,detail,
+serverfault.com,747052,936234,test,detail,1 2 3 4 5 6 7 8 9
+serverfault.com,192952,169613,test,detail,1 2 3 4 5 6 7
+stats.stackexchange.com,288623,551612,test,detail,5 6 7 8 9
+stats.stackexchange.com,50028,97794,test,detail,3 4
+serverfault.com,204770,181675,test,detail,1 3
+stats.stackexchange.com,338426,639597,test,none,
+serverfault.com,704415,872201,test,detail,3 4 5 6
+serverfault.com,362241,365594,test,detail,1 2 3 4 5
+serverfault.com,704415,872169,test,detail,2 3 4 5 6 7
+stats.stackexchange.com,106191,205435,test,detail,9

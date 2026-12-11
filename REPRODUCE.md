@@ -152,6 +152,27 @@ python experiments/semantic_replies.py score "$forum_cache" --verify
 python experiments/detail_oracle.py "$forum_cache" --verify
 ```
 
+### Прогноз эффекта детали
+
+Для [проверки переноса](research/DETAIL_EFFECT.md) используются предыдущие форумные кеши, веса из `results/semantic_replies/summary.json` и размеченные реплики из двух проверок. Добавь Server Fault и Cross Validated в тот же внешний кеш.
+
+```bash
+revision=0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c
+for forum in serverfault.com stats.stackexchange.com; do
+  mkdir -p "$forum_cache/$forum-xml"
+  curl --fail --location --continue-at - \
+    "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/$revision/$forum.7z" \
+    -o "$forum_cache/$forum.7z"
+  bsdtar -xf "$forum_cache/$forum.7z" -C "$forum_cache/$forum-xml" Posts.xml Comments.xml PostHistory.xml
+  python experiments/detail_effect.py prepare "$forum" "$forum_cache/$forum.7z" \
+    "$forum_cache/$forum-xml" "$forum_cache"
+  python experiments/detail_effect.py measure "$forum_cache" "$forum"
+done
+python experiments/detail_effect.py score "$forum_cache" --verify
+```
+
+Для просмотра исходных пар и номеров слов до разметки есть команда `python experiments/detail_effect.py review "$forum_cache" test`. Записанные метки сохранены в `results/detail_effect/labels.csv`.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:

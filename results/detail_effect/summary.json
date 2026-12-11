@@ -1,0 +1,276 @@
+{
+  "sources": {
+    "serverfault.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "342b17070f371406735b029b3dc3a948d6d59cf51858bb27f04a0df194a239ac",
+      "xml_sha256": {
+        "Posts.xml": "7707341832fad56500b671c6f0739405c6ccd01e21b23d46e85cbf0d0c316130",
+        "Comments.xml": "f342f036b62e792ce2b41943c143f8864781dc7a8d6abf40e722ef489f93d558",
+        "PostHistory.xml": "1b44138f06550d0177550211235715ac49ddae1e4951b7b447835759988a106a"
+      },
+      "solutions": 145122,
+      "eligible_posts": 2287,
+      "recorded_replies": 5107
+    },
+    "stats.stackexchange.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "29a07c572c013166c03285ccc788c0e42f128b8317ea8365228506cc8df4bf85",
+      "xml_sha256": {
+        "Posts.xml": "ccadca2e5c13819660c149b920a57dd862fc5e55fd76006c5ce366a85a54cf04",
+        "Comments.xml": "eec18749907ebd6fdba8284cf3e40ec36767afefbab4a6516841b31be143ecf2",
+        "PostHistory.xml": "15f641707810ad77880d6a685a82d7b30b85361c9ae0d13e291bfbf6c1e0dd10"
+      },
+      "solutions": 59615,
+      "eligible_posts": 1249,
+      "recorded_replies": 2823
+    }
+  },
+  "training_posts": 3329,
+  "training_labeled": 192,
+  "test_labeled": 111,
+  "model": {
+    "mean_gain": 0.019562579476636588,
+    "weights": [
+      0.0008029831279600276,
+      1.798634927974554e-17,
+      0.0012096660354919957,
+      0.0031917409671138905,
+      -0.004124250920187272,
+      -0.004815577859161431,
+      -0.001910261128838956,
+      -0.0002645294643121546,
+      -0.010626513715747658,
+      -0.0010245790101939794,
+      0.012555344821065675,
+      0.0010033983351877553,
+      -0.006971406823577075,
+      -0.006149715840080991,
+      0.0021880038366463316,
+      0.010913851625192135,
+      0.02685248740430703,
+      -0.004227376711582705,
+      0.0,
+      -0.006241926766960603,
+      0.003961929639445793,
+      -0.0007219774417944082,
+      -0.005341651163818883,
+      -0.0105006110342783,
+      0.0,
+      0.009906989420378225
+    ],
+    "intercept": 0.020072206550869904,
+    "detail_labels": 153,
+    "up": 32,
+    "down": 34,
+    "unchanged": 87
+  },
+  "excluded_titles": {
+    "serverfault.com": 0,
+    "stats.stackexchange.com": 0
+  },
+  "full_reply": {
+    "posts": 3536,
+    "means": {
+      "direct": 0.23826092373902547,
+      "before": 0.23653753185593854,
+      "average_effect": 0.23720258836626992,
+      "learned_effect": 0.23556450917994542,
+      "best_observed": 0.30541144370953405
+    },
+    "learned_vs_direct": {
+      "delta": -0.0026964145590800312,
+      "ci95": [
+        -0.007602472182334874,
+        0.002212073536286267
+      ],
+      "better": 110,
+      "worse": 133,
+      "equal": 3293
+    },
+    "learned_vs_average": {
+      "delta": -0.0016380791863245157,
+      "ci95": [
+        -0.006712815613771043,
+        0.0033988904111295934
+      ],
+      "better": 121,
+      "worse": 135,
+      "equal": 3280
+    },
+    "learned_vs_before": {
+      "delta": -0.0009730226759931123,
+      "ci95": [
+        -0.006181376802775141,
+        0.004252344624872782
+      ],
+      "better": 124,
+      "worse": 139,
+      "equal": 3273
+    }
+  },
+  "by_site": {
+    "serverfault.com": {
+      "posts": 2287,
+      "means": {
+        "direct": 0.198286067567452,
+        "before": 0.19720875514427347,
+        "average_effect": 0.1975599490139402,
+        "learned_effect": 0.1941478544145357,
+        "best_observed": 0.2601881978711154
+      },
+      "learned_vs_direct": {
+        "delta": -0.004138213152916323,
+        "ci95": [
+          -0.010252372664260538,
+          0.0018543923357488095
+        ],
+        "better": 65,
+        "worse": 82,
+        "equal": 2140
+      },
+      "learned_vs_average": {
+        "delta": -0.003412094599404516,
+        "ci95": [
+          -0.009874964395165269,
+          0.002851612540991974
+        ],
+        "better": 73,
+        "worse": 86,
+        "equal": 2128
+      },
+      "learned_vs_before": {
+        "delta": -0.0030609007297377946,
+        "ci95": [
+          -0.0095596163794759,
+          0.003227715008264818
+        ],
+        "better": 74,
+        "worse": 88,
+        "equal": 2125
+      }
+    },
+    "stats.stackexchange.com": {
+      "posts": 1249,
+      "means": {
+        "direct": 0.31145747783381206,
+        "before": 0.3085510725601643,
+        "average_effect": 0.3097908319201355,
+        "learned_effect": 0.3114010900033979,
+        "best_observed": 0.38821813965225915
+      },
+      "learned_vs_direct": {
+        "delta": -5.6387830414219255e-05,
+        "ci95": [
+          -0.008427979943948801,
+          0.008403739062836183
+        ],
+        "better": 45,
+        "worse": 51,
+        "equal": 1153
+      },
+      "learned_vs_average": {
+        "delta": 0.0016102580832623216,
+        "ci95": [
+          -0.00675332579728507,
+          0.010273804230047014
+        ],
+        "better": 48,
+        "worse": 49,
+        "equal": 1152
+      },
+      "learned_vs_before": {
+        "delta": 0.0028500174432335382,
+        "ci95": [
+          -0.005911561152777733,
+          0.011719434704875534
+        ],
+        "better": 50,
+        "worse": 51,
+        "equal": 1148
+      }
+    }
+  },
+  "detail_only": {
+    "posts": 48,
+    "means": {
+      "direct": 0.29785553683999844,
+      "before": 0.29785553683999844,
+      "average_effect": 0.29785553683999844,
+      "learned_effect": 0.28743887017333175,
+      "best_observed": 0.31030945310909536
+    },
+    "learned_vs_direct": {
+      "delta": -0.010416666666666666,
+      "ci95": [
+        -0.03125,
+        0.0
+      ],
+      "better": 0,
+      "worse": 1,
+      "equal": 47
+    },
+    "learned_vs_average": {
+      "delta": -0.010416666666666666,
+      "ci95": [
+        -0.03125,
+        0.0
+      ],
+      "better": 0,
+      "worse": 1,
+      "equal": 47
+    },
+    "learned_vs_before": {
+      "delta": -0.010416666666666666,
+      "ci95": [
+        -0.03125,
+        0.0
+      ],
+      "better": 0,
+      "worse": 1,
+      "equal": 47
+    }
+  },
+  "effect_error": {
+    "conditional": {
+      "posts": 47,
+      "replies": 93,
+      "mse": {
+        "learned_effect_conditional_mse": 0.03473278537908052,
+        "average_effect_conditional_mse": 0.027561946076369113
+      },
+      "learned_minus_average": {
+        "delta": 0.0071708393027114,
+        "ci95": [
+          -0.0008769838208760957,
+          0.022100429047056783
+        ],
+        "better": 37,
+        "worse": 10,
+        "equal": 0
+      }
+    },
+    "expected": {
+      "posts": 48,
+      "replies": 111,
+      "mse": {
+        "learned_effect_expected_mse": 0.025118967658428845,
+        "average_effect_expected_mse": 0.022469605830734807
+      },
+      "learned_minus_average": {
+        "delta": 0.0026493618276940355,
+        "ci95": [
+          -0.00026528924006008405,
+          0.007805182989526769
+        ],
+        "better": 35,
+        "worse": 13,
+        "equal": 0
+      }
+    }
+  },
+  "switches": {
+    "direct": 882,
+    "average_effect": 956,
+    "before": 974
+  }
+}
