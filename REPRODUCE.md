@@ -181,6 +181,29 @@ python experiments/detail_effect.py score "$forum_cache" --verify
 python experiments/detail_effect_oracle.py "$forum_cache" --verify
 ```
 
+### Прогноз качества выдачи до ответа
+
+[Проверка](research/PRE_REPLY_QUALITY.md) использует тот же внешний кеш, включая старые измерения Super User и Unix & Linux. Сначала добавь два новых сайта. Затем собери признаки по найденным документам на всех четырёх сайтах.
+
+```bash
+revision=0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c
+for forum in blender.stackexchange.com tex.stackexchange.com; do
+  mkdir -p "$forum_cache/$forum-xml"
+  curl --fail --location --continue-at - \
+    "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/$revision/$forum.7z" \
+    -o "$forum_cache/$forum.7z"
+  bsdtar -xf "$forum_cache/$forum.7z" -C "$forum_cache/$forum-xml" Posts.xml Comments.xml PostHistory.xml
+  python experiments/pre_reply_quality.py prepare "$forum" "$forum_cache/$forum.7z" \
+    "$forum_cache/$forum-xml" "$forum_cache"
+done
+for forum in superuser.com unix.stackexchange.com blender.stackexchange.com tex.stackexchange.com; do
+  python experiments/pre_reply_quality.py measure "$forum_cache" "$forum"
+done
+python experiments/pre_reply_quality.py score "$forum_cache" --verify
+```
+
+Последняя команда также сверяет признаки и исходы прежних обучающих примеров. Подготовленные индексы и признаки остаются во внешнем кеше.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:
