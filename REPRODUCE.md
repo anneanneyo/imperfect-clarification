@@ -123,6 +123,27 @@ python experiments/audit_apple_replies.py "$forum_cache" --verify
 
 Для переобучения достаточно сохранённых измерений. Аудит Ask Different дополнительно пересчитывает запросы из того же индекса, в том числе с удалением отдельных слов реплики.
 
+## Смысловая разметка уточняющих ответов
+
+Для [проверки полезных деталей](research/SEMANTIC_REPLIES.md) нужны ранее рассчитанные измерения и SQLite-индексы Super User, Unix & Linux и Ask Different, Python 3.12, NumPy 2.2.6 и SciPy 1.15.3. Авторские метки уже сохранены в `results/semantic_replies/labels.csv`. В последней колонке указаны номера слов в порядке их добавления к запросу, начиная с 1.
+
+```bash
+revision=0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c
+for forum in gis.stackexchange.com webapps.stackexchange.com; do
+  mkdir -p "$forum_cache/$forum-xml"
+  curl --fail --location --continue-at - \
+    "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/$revision/$forum.7z" \
+    -o "$forum_cache/$forum.7z"
+  bsdtar -xf "$forum_cache/$forum.7z" -C "$forum_cache/$forum-xml" Posts.xml Comments.xml PostHistory.xml
+  python experiments/semantic_replies.py prepare "$forum" "$forum_cache/$forum.7z" \
+    "$forum_cache/$forum-xml" "$forum_cache"
+  python experiments/semantic_replies.py measure "$forum_cache" "$forum"
+done
+python experiments/semantic_replies.py score "$forum_cache" --verify
+```
+
+Последняя команда восстанавливает фиксированную выборку для разметки, проверяет метки, повторяет поисковые проверки с двумя группами слов и сверяет веса и оценки.
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:

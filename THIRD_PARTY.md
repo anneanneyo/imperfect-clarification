@@ -30,6 +30,8 @@ E026 использует эти же 12 отобранных записей E02
 
 Для [теста прогноза эффекта ответа](research/REPLY_EFFECT_PROTOCOL.md) добавлены Android Enthusiasts и Database Administrators из того же снимка. Архивы проверяются по SHA-256, хеши XML сохранены в результатах. Подборка 21 смены лидера относится к ранее оценённым веткам Ask Different.
 
+В [опыте со смысловой разметкой](research/SEMANTIC_REPLIES_PROTOCOL.md) новые тестовые сайты — GIS и Web Applications. Тексты хранятся во внешнем кеше. Метки полезных деталей и номера слов в репликах являются нашей разметкой.
+
 ## Более ранние этапы
 
 Внешние источники и условия, обнаруженные при аудите: [реестр сред](research/EXTERNAL_ENVIRONMENT_AUDIT_2026-10-27.md), [ClarifyBench](research/CLARIFYBENCH_STATE_PROBE.md), [проверка BAG](research/E010_RESULTS.md), [обзор RegretBench](research/LITERATURE_FOLLOWUP_E010.md). Полные скачанные корпуса и код авторов остаются во внешнем cache. Производные результаты не означают, что все внешние наборы имеют одну лицензию или что весь benchmark воспроизведён.

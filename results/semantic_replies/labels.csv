@@ -1,0 +1,272 @@
+site,post,comment,split,label,detail_words
+unix.stackexchange.com,399609,713648,train,detail,1 4 5 8
+unix.stackexchange.com,310109,545290,train,none,
+unix.stackexchange.com,368466,654771,train,detail,
+unix.stackexchange.com,487880,895150,train,none,
+unix.stackexchange.com,484667,888383,train,none,
+unix.stackexchange.com,545629,1012961,train,detail,4 5
+superuser.com,605452,747703,train,detail,
+superuser.com,1360938,2044664,train,none,
+superuser.com,1651965,2527975,train,detail,1 3
+unix.stackexchange.com,46520,64594,train,detail,4 5 8 9
+superuser.com,620456,770830,train,detail,1 2 3 4 5
+unix.stackexchange.com,126170,201840,train,none,
+superuser.com,1570862,2393082,train,detail,1
+superuser.com,1143084,1643664,train,detail,
+superuser.com,870321,1157919,train,detail,3 4 5 6
+superuser.com,1446820,2184075,train,detail,3 5 8
+unix.stackexchange.com,148967,241957,train,unclear,
+superuser.com,598491,736955,train,detail,1 2
+superuser.com,632202,788977,train,detail,4 5 6
+superuser.com,1634349,2497265,train,detail,5 6
+unix.stackexchange.com,451207,870024,train,detail,2 3 4
+superuser.com,1595832,2433364,train,detail,2 5
+superuser.com,663134,839822,train,detail,1 3 4 5
+unix.stackexchange.com,189241,316105,train,detail,4 5 6 7
+unix.stackexchange.com,631018,1180909,train,detail,2 3 4 5
+superuser.com,769142,997602,train,none,
+superuser.com,653421,822798,train,detail,1 2 3 4 5
+superuser.com,805346,1055112,train,detail,1
+unix.stackexchange.com,148874,241795,train,detail,
+unix.stackexchange.com,140570,227175,train,none,
+unix.stackexchange.com,561957,1045281,train,detail,1 2 3 4 6 7
+unix.stackexchange.com,381167,677302,train,detail,7 8 9
+superuser.com,460964,540416,train,detail,1 2
+superuser.com,894450,1198749,train,detail,4 7
+superuser.com,213699,217825,train,detail,3 9
+unix.stackexchange.com,259584,449323,train,detail,1 2 3
+unix.stackexchange.com,272582,473239,train,detail,4 5
+superuser.com,1004373,1389921,train,detail,2 3 4 8
+unix.stackexchange.com,454563,826148,train,detail,2 3
+unix.stackexchange.com,587582,1094577,train,none,
+unix.stackexchange.com,89747,134924,train,detail,
+unix.stackexchange.com,426761,769646,train,detail,1 2
+superuser.com,1425756,2151995,train,detail,1 2 3
+superuser.com,740091,951940,train,detail,4 5
+superuser.com,693343,881347,train,detail,2 4
+unix.stackexchange.com,417900,750477,train,detail,1 3 4 5
+unix.stackexchange.com,440642,797289,train,detail,3
+superuser.com,948735,1293257,train,detail,1 6
+superuser.com,598653,737221,train,detail,3 4 5
+unix.stackexchange.com,260603,451232,train,detail,2 3 7 8
+superuser.com,428215,491951,train,detail,3
+superuser.com,1626341,2483007,train,none,
+superuser.com,291044,304940,train,none,
+superuser.com,1018008,1413113,train,detail,3 5 6 8
+unix.stackexchange.com,265486,459727,train,detail,6 7 8
+superuser.com,1204415,1754279,train,unclear,
+unix.stackexchange.com,252602,435686,train,detail,2 3
+unix.stackexchange.com,272838,473659,train,detail,
+superuser.com,466003,548991,train,none,
+superuser.com,1208434,1762142,train,unclear,
+superuser.com,909006,1221785,train,detail,1 5 6 7 8
+unix.stackexchange.com,276505,480395,train,detail,5 6 7
+unix.stackexchange.com,146582,237228,train,unclear,
+unix.stackexchange.com,426761,769664,train,unclear,
+superuser.com,1126720,1612674,train,detail,2 3 4 5
+unix.stackexchange.com,563155,1046919,train,detail,1 4
+unix.stackexchange.com,98068,223637,train,detail,4 5
+superuser.com,853212,1128633,train,detail,1 3
+superuser.com,1048827,1469063,train,detail,1 5
+superuser.com,1485030,2239928,train,none,
+superuser.com,1143084,1643676,train,detail,4 5
+unix.stackexchange.com,153298,251356,train,detail,5 8
+superuser.com,1043845,1459913,train,none,
+unix.stackexchange.com,203875,343366,train,detail,2 3
+unix.stackexchange.com,583150,1085821,train,none,
+unix.stackexchange.com,205175,345828,train,detail,4 5
+unix.stackexchange.com,597990,1116478,train,detail,1 4 5
+unix.stackexchange.com,101867,155525,train,detail,
+unix.stackexchange.com,461314,839193,train,detail,2 3 4 5
+unix.stackexchange.com,138079,220751,train,detail,1 4 5 6
+unix.stackexchange.com,364229,646477,train,detail,2 6
+superuser.com,997395,1377775,train,detail,1 4 5
+superuser.com,731419,938733,train,detail,1 5 6 8
+superuser.com,1019199,1415115,train,detail,1 5
+unix.stackexchange.com,198384,333314,train,none,
+superuser.com,1193738,1734410,train,detail,1 2 3 5 6 7
+unix.stackexchange.com,198384,333924,train,detail,6
+unix.stackexchange.com,298109,523935,train,none,
+superuser.com,1528299,2317398,train,none,
+superuser.com,1569086,2390379,train,detail,3 4 5
+superuser.com,932184,1264000,train,detail,1 2 3 4
+superuser.com,1214355,1772749,train,detail,1 5 6 7 9
+unix.stackexchange.com,313259,550654,train,detail,1 2 5
+unix.stackexchange.com,506317,935356,train,detail,
+superuser.com,901484,1208780,train,detail,1 2 3
+superuser.com,576345,704572,train,none,
+superuser.com,408603,465454,train,detail,2 3
+superuser.com,402688,457869,train,detail,2
+superuser.com,1043171,1458810,train,unclear,
+unix.stackexchange.com,366613,651176,train,none,
+superuser.com,915142,1233803,train,detail,5
+superuser.com,313447,334864,train,detail,6 7 10
+superuser.com,589844,724035,train,detail,
+unix.stackexchange.com,107849,165890,train,detail,2
+unix.stackexchange.com,404995,724384,train,detail,2 3 4
+superuser.com,731481,938790,train,detail,3 4
+superuser.com,1435962,2167054,train,none,
+unix.stackexchange.com,169192,278777,train,detail,1 2
+unix.stackexchange.com,591130,1102272,train,detail,1
+unix.stackexchange.com,593884,1108053,train,detail,2 3 4 5 6
+unix.stackexchange.com,273106,474116,train,detail,1
+unix.stackexchange.com,199998,336142,train,none,
+unix.stackexchange.com,322864,567784,train,detail,6
+superuser.com,1040894,1455101,train,none,
+superuser.com,1379589,2082864,train,detail,2 3 4
+superuser.com,1076719,1520939,train,detail,2 3 7 8
+superuser.com,922677,1247954,train,detail,2 3
+unix.stackexchange.com,621938,1163350,train,detail,1
+unix.stackexchange.com,338951,598929,train,detail,7
+superuser.com,1605996,2447941,train,detail,4 5 6
+unix.stackexchange.com,587875,1095123,train,detail,2 3 4 5 6 7
+superuser.com,310946,331495,train,detail,1 3 4 5
+unix.stackexchange.com,562601,1045747,train,none,
+unix.stackexchange.com,8999,11380,train,detail,2 5
+superuser.com,1572633,2395812,train,none,
+unix.stackexchange.com,187047,312301,train,detail,1 2 3 4
+unix.stackexchange.com,88994,133251,train,detail,3 4
+unix.stackexchange.com,598221,1116653,train,detail,3 4 6 7 8
+apple.stackexchange.com,16446,25656,apple_audit,detail,1 2 3 4 5
+apple.stackexchange.com,16446,25671,apple_audit,unclear,
+apple.stackexchange.com,54445,62329,apple_audit,detail,1 3
+apple.stackexchange.com,54445,62331,apple_audit,none,
+apple.stackexchange.com,57011,65477,apple_audit,detail,4 5 9
+apple.stackexchange.com,57011,65473,apple_audit,none,
+apple.stackexchange.com,101577,119671,apple_audit,detail,5 6
+apple.stackexchange.com,101577,119666,apple_audit,detail,1 3 4 5
+apple.stackexchange.com,121503,141768,apple_audit,detail,1 2 3 5
+apple.stackexchange.com,121503,141761,apple_audit,detail,1 2 3
+apple.stackexchange.com,152649,179804,apple_audit,detail,1 2 3
+apple.stackexchange.com,152649,179674,apple_audit,detail,1 2 6 8 9
+apple.stackexchange.com,174707,205816,apple_audit,detail,1 2 3
+apple.stackexchange.com,174707,205833,apple_audit,detail,2 3 5 6 7
+apple.stackexchange.com,182255,217052,apple_audit,detail,1
+apple.stackexchange.com,182255,217264,apple_audit,detail,1 2 3 4 5 6 7 8
+apple.stackexchange.com,205646,247997,apple_audit,detail,1 2 4 5 6 7 8
+apple.stackexchange.com,205646,247991,apple_audit,detail,2
+apple.stackexchange.com,216285,261371,apple_audit,detail,1 2 3
+apple.stackexchange.com,216285,271878,apple_audit,detail,4 5 6 7 8 9
+apple.stackexchange.com,220824,267433,apple_audit,detail,1
+apple.stackexchange.com,220824,267483,apple_audit,detail,1 2
+apple.stackexchange.com,235713,288316,apple_audit,detail,1 2
+apple.stackexchange.com,235713,288305,apple_audit,detail,2 3 4 6 7
+apple.stackexchange.com,271132,340786,apple_audit,detail,1 7
+apple.stackexchange.com,271132,340804,apple_audit,none,
+apple.stackexchange.com,273117,343366,apple_audit,none,
+apple.stackexchange.com,273117,343368,apple_audit,none,
+apple.stackexchange.com,287201,362570,apple_audit,detail,2 3
+apple.stackexchange.com,287201,362572,apple_audit,none,
+apple.stackexchange.com,302064,386452,apple_audit,detail,6 7 8 9
+apple.stackexchange.com,302064,381861,apple_audit,detail,5 6 7
+apple.stackexchange.com,350554,460365,apple_audit,none,
+apple.stackexchange.com,350554,460361,apple_audit,detail,1 2
+apple.stackexchange.com,363324,482746,apple_audit,detail,2 3 4 5 6 8
+apple.stackexchange.com,363324,482761,apple_audit,detail,2 3 4 5 6
+apple.stackexchange.com,379111,512560,apple_audit,detail,1
+apple.stackexchange.com,379111,512493,apple_audit,detail,
+apple.stackexchange.com,381538,517812,apple_audit,detail,
+apple.stackexchange.com,381538,517816,apple_audit,none,
+apple.stackexchange.com,414175,579866,apple_audit,detail,4 5
+apple.stackexchange.com,414175,580034,apple_audit,detail,1 2 3 4 5 6 7
+gis.stackexchange.com,280074,447256,test,detail,1 3 4
+gis.stackexchange.com,280074,447281,test,none,
+gis.stackexchange.com,181852,274060,test,detail,4 5 6
+gis.stackexchange.com,181852,274085,test,detail,1
+gis.stackexchange.com,57722,84921,test,detail,3 4 7 8
+gis.stackexchange.com,57722,84941,test,detail,
+gis.stackexchange.com,310002,502413,test,detail,2 3 4 5
+gis.stackexchange.com,310002,502416,test,none,
+gis.stackexchange.com,197689,299644,test,none,
+gis.stackexchange.com,197689,299647,test,detail,6 7
+gis.stackexchange.com,1507,1323,test,detail,2
+gis.stackexchange.com,1507,1379,test,detail,4 5 6 7 8
+gis.stackexchange.com,343240,560693,test,detail,2 5
+gis.stackexchange.com,343240,560779,test,none,
+gis.stackexchange.com,198412,300809,test,detail,1
+gis.stackexchange.com,198412,300811,test,detail,1 2
+gis.stackexchange.com,232890,362401,test,detail,1
+gis.stackexchange.com,232890,362444,test,detail,1 2 3 4
+gis.stackexchange.com,232890,362669,test,detail,1 2 3 4 5
+gis.stackexchange.com,331036,540141,test,detail,2 7
+gis.stackexchange.com,331036,540152,test,detail,1 2 3 6 8 9
+gis.stackexchange.com,85493,118452,test,none,
+gis.stackexchange.com,85493,118459,test,none,
+gis.stackexchange.com,103187,144855,test,none,
+gis.stackexchange.com,103187,144858,test,detail,1 2 3 4 6
+gis.stackexchange.com,17378,23102,test,detail,2 4 5 6 7
+gis.stackexchange.com,17378,23105,test,detail,2 6 7 8
+gis.stackexchange.com,137954,198939,test,detail,2 3 4 6 9
+gis.stackexchange.com,137954,198964,test,none,
+gis.stackexchange.com,345124,563788,test,detail,1 2 3 4
+gis.stackexchange.com,345124,563873,test,detail,2 3 7 9
+gis.stackexchange.com,200155,303522,test,detail,2 3 4
+gis.stackexchange.com,200155,303524,test,detail,2 3 4 5 6 7
+gis.stackexchange.com,264416,419558,test,detail,2 3 6
+gis.stackexchange.com,264416,424674,test,none,
+gis.stackexchange.com,304790,491666,test,detail,1 2 3 4 6
+gis.stackexchange.com,304790,491802,test,detail,1
+gis.stackexchange.com,229961,357708,test,detail,1 2 5
+gis.stackexchange.com,229961,357730,test,detail,1 2 4 5
+gis.stackexchange.com,158790,235245,test,detail,1 2 3 4 5 6
+gis.stackexchange.com,158790,235468,test,detail,1 2 5
+gis.stackexchange.com,188298,283916,test,detail,5
+gis.stackexchange.com,188298,364842,test,none,
+gis.stackexchange.com,223232,344290,test,detail,
+gis.stackexchange.com,223232,344354,test,detail,4 6
+gis.stackexchange.com,114247,162067,test,detail,7 8 9
+gis.stackexchange.com,114247,162070,test,detail,1 2
+gis.stackexchange.com,167914,249979,test,detail,
+gis.stackexchange.com,167914,249982,test,detail,2 3 4 5
+gis.stackexchange.com,167914,249987,test,detail,2 6 7
+webapps.stackexchange.com,18252,13860,test,detail,1
+webapps.stackexchange.com,18252,13863,test,detail,1 2 5 6 7
+webapps.stackexchange.com,49901,39962,test,detail,3 4
+webapps.stackexchange.com,49901,39979,test,none,
+webapps.stackexchange.com,92920,81680,test,detail,2 3
+webapps.stackexchange.com,92920,81688,test,detail,1 3 4 5
+webapps.stackexchange.com,99501,86489,test,detail,2 4 7
+webapps.stackexchange.com,99501,96427,test,detail,3 4 5 6 7
+webapps.stackexchange.com,24268,18519,test,detail,1 2 3 4 5 6 7
+webapps.stackexchange.com,24268,18524,test,none,
+webapps.stackexchange.com,119628,108024,test,none,
+webapps.stackexchange.com,119628,108037,test,none,
+webapps.stackexchange.com,52637,42687,test,detail,3 4
+webapps.stackexchange.com,52637,42724,test,none,
+webapps.stackexchange.com,88245,75602,test,detail,1 2 3 4 5
+webapps.stackexchange.com,88245,75605,test,none,
+webapps.stackexchange.com,60505,48479,test,detail,1 5 6
+webapps.stackexchange.com,60505,71089,test,none,
+webapps.stackexchange.com,87420,74649,test,none,
+webapps.stackexchange.com,87420,74660,test,unclear,
+webapps.stackexchange.com,31307,25346,test,detail,2 3 4
+webapps.stackexchange.com,31307,25415,test,detail,2 4 5 6
+webapps.stackexchange.com,99995,87064,test,detail,1 2 4 5 6 7
+webapps.stackexchange.com,99995,87087,test,none,
+webapps.stackexchange.com,78376,66025,test,none,
+webapps.stackexchange.com,78376,66027,test,detail,3 4
+webapps.stackexchange.com,78376,66029,test,detail,1 3 4 5 6
+webapps.stackexchange.com,86464,73612,test,detail,1 5 6 7 8
+webapps.stackexchange.com,86464,73654,test,none,
+webapps.stackexchange.com,97742,84519,test,detail,1 5 6
+webapps.stackexchange.com,97742,84524,test,none,
+webapps.stackexchange.com,1176,750,test,detail,
+webapps.stackexchange.com,1176,755,test,detail,1 2 3 4 6 7
+webapps.stackexchange.com,53323,42844,test,detail,1
+webapps.stackexchange.com,53323,42846,test,detail,1
+webapps.stackexchange.com,116994,105049,test,none,
+webapps.stackexchange.com,116994,105060,test,none,
+webapps.stackexchange.com,116994,105064,test,detail,
+webapps.stackexchange.com,115556,103450,test,detail,2 3 4 6
+webapps.stackexchange.com,115556,103460,test,detail,4 5 7 8 9 10
+webapps.stackexchange.com,49842,39905,test,detail,1
+webapps.stackexchange.com,49842,39913,test,detail,1 2
+webapps.stackexchange.com,119951,108399,test,none,
+webapps.stackexchange.com,119951,108469,test,none,
+webapps.stackexchange.com,74819,62823,test,none,
+webapps.stackexchange.com,74819,62826,test,detail,1
+webapps.stackexchange.com,149135,135742,test,none,
+webapps.stackexchange.com,149135,135744,test,detail,3 4 5
+webapps.stackexchange.com,80675,68290,test,detail,2 3 4 6 7
+webapps.stackexchange.com,80675,68400,test,detail,1 2 3
+webapps.stackexchange.com,80675,68406,test,detail,1 2 4 8
