@@ -1,0 +1,608 @@
+{
+  "sources": {
+    "electronics.stackexchange.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "f74c676ff042a3f14af428acc02ae5e8877c8a9c50a34d5614537618abb29bb4",
+      "xml_sha256": {
+        "Posts.xml": "03ac108fb63715a92fe7eefc8411a6aae9243ba0a8b3b64c508222c64cce6ac8",
+        "Comments.xml": "2485c0c00780970e2aa428c486324d5144a82d060d2cb18b1ae68efb12726f96",
+        "PostHistory.xml": "f68039c9ac22cd1d12acb5bf438097a779d16e81863fe28b0e8eb89e3fe5d2d7"
+      },
+      "solutions": 77350,
+      "eligible_posts": 1503,
+      "recorded_replies": 3417
+    },
+    "diy.stackexchange.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "1dcb82bfe01feee556dd0fdf2020e35633c19565791ee77820732546bbe47205",
+      "xml_sha256": {
+        "Posts.xml": "f2a65fd4dffef5300b6f1b8eb994dd874bae9d39af441a0c023beb6e5546c6a9",
+        "Comments.xml": "d01fa2aa615089a5cc0ad5faac73dae95db9c4b463c9e8ddf095c03a4f7d6dba",
+        "PostHistory.xml": "68a5d9f7b4c8181e0659c545c555aae637ac9ba81dfb7fbfe806de0eded65754"
+      },
+      "solutions": 21995,
+      "eligible_posts": 412,
+      "recorded_replies": 963
+    }
+  },
+  "excluded_titles": {
+    "electronics.stackexchange.com": 0,
+    "diy.stackexchange.com": 0
+  },
+  "posts": 1915,
+  "replies": 4380,
+  "selection_groups": [
+    "bm25_rank",
+    "document_content",
+    "new_question_words"
+  ],
+  "noninferiority_margin": 0.005,
+  "selected": {
+    "posts": 1915,
+    "quality": {
+      "before": {
+        "ridge_before": 0.2328128097465392,
+        "rank_probability": 0.234230755343541,
+        "ridge_after": 0.2300792427982732,
+        "legacy": 0.22770320546680153
+      },
+      "after": {
+        "ridge_before": 0.24336857667645925,
+        "rank_probability": 0.24798504938422578,
+        "ridge_after": 0.24547759778039047,
+        "legacy": 0.24165255783349454
+      },
+      "mse": {
+        "ridge_before": 0.015620778402823554,
+        "rank_probability": 0.017142356358444192,
+        "ridge_after": 0.015976847138168555,
+        "legacy": 0.016104476651133463
+      }
+    },
+    "contrasts": {
+      "rank_probability_vs_ridge_before_after": {
+        "delta": 0.00461647270776653,
+        "ci95": [
+          -0.0010620304525739376,
+          0.010137513944416903
+        ],
+        "better": 66,
+        "worse": 48,
+        "equal": 1801
+      },
+      "rank_probability_vs_ridge_before_before": {
+        "delta": 0.001417945597001794,
+        "ci95": [
+          -0.003340141108832912,
+          0.006045545600922717
+        ],
+        "better": 57,
+        "worse": 41,
+        "equal": 1817
+      },
+      "rank_probability_vs_ridge_before_mse": {
+        "delta": 0.0015215779556206367,
+        "ci95": [
+          0.000793420326203149,
+          0.0022712768121169683
+        ],
+        "better": 860,
+        "worse": 1054,
+        "equal": 1
+      },
+      "rank_probability_vs_ridge_after_after": {
+        "delta": 0.002507451603835325,
+        "ci95": [
+          -0.0032063849785844813,
+          0.008114433747874725
+        ],
+        "better": 70,
+        "worse": 46,
+        "equal": 1799
+      },
+      "ridge_before_vs_ridge_after_after": {
+        "delta": -0.002109021103931205,
+        "ci95": [
+          -0.007027446413757318,
+          0.002769377378665696
+        ],
+        "better": 41,
+        "worse": 36,
+        "equal": 1838
+      },
+      "rank_probability_vs_legacy_after": {
+        "delta": 0.0063324915507312445,
+        "ci95": [
+          0.00024881436852813567,
+          0.012323854036357643
+        ],
+        "better": 67,
+        "worse": 42,
+        "equal": 1806
+      },
+      "ridge_before_vs_legacy_after": {
+        "delta": 0.0017160188429647127,
+        "ci95": [
+          -0.0055708585820878195,
+          0.00912089746262501
+        ],
+        "better": 86,
+        "worse": 80,
+        "equal": 1749
+      }
+    }
+  },
+  "by_site": {
+    "electronics.stackexchange.com": {
+      "posts": 1503,
+      "quality": {
+        "before": {
+          "ridge_before": 0.22775131674376503,
+          "rank_probability": 0.22758909323858592,
+          "ridge_after": 0.2251906479101938,
+          "legacy": 0.22240609290487726
+        },
+        "after": {
+          "ridge_before": 0.24005389519494333,
+          "rank_probability": 0.24341637601153635,
+          "ridge_after": 0.24297583986027693,
+          "legacy": 0.23548263105707398
+        },
+        "mse": {
+          "ridge_before": 0.01488748711361995,
+          "rank_probability": 0.016308994184086375,
+          "ridge_after": 0.015335000396051892,
+          "legacy": 0.015606818687602293
+        }
+      },
+      "contrasts": {
+        "rank_probability_vs_ridge_before_after": {
+          "delta": 0.003362480816592987,
+          "ci95": [
+            -0.0027771419092807175,
+            0.009538130960581839
+          ],
+          "better": 49,
+          "worse": 36,
+          "equal": 1418
+        },
+        "rank_probability_vs_ridge_before_before": {
+          "delta": -0.0001622235051791504,
+          "ci95": [
+            -0.005498180242677039,
+            0.005065667686908606
+          ],
+          "better": 39,
+          "worse": 34,
+          "equal": 1430
+        },
+        "rank_probability_vs_ridge_before_mse": {
+          "delta": 0.0014215070704664272,
+          "ci95": [
+            0.0006021854474233582,
+            0.0022397821806692856
+          ],
+          "better": 666,
+          "worse": 836,
+          "equal": 1
+        },
+        "rank_probability_vs_ridge_after_after": {
+          "delta": 0.0004405361512593791,
+          "ci95": [
+            -0.005992101304513671,
+            0.0067976717520781054
+          ],
+          "better": 52,
+          "worse": 38,
+          "equal": 1413
+        },
+        "ridge_before_vs_ridge_after_after": {
+          "delta": -0.002921944665333608,
+          "ci95": [
+            -0.008695387908761608,
+            0.0025371358156476773
+          ],
+          "better": 28,
+          "worse": 28,
+          "equal": 1447
+        },
+        "rank_probability_vs_legacy_after": {
+          "delta": 0.007933744954462358,
+          "ci95": [
+            0.0011691322183297655,
+            0.014784040507172243
+          ],
+          "better": 52,
+          "worse": 30,
+          "equal": 1421
+        },
+        "ridge_before_vs_legacy_after": {
+          "delta": 0.00457126413786937,
+          "ci95": [
+            -0.003394952432570158,
+            0.012534751729643443
+          ],
+          "better": 64,
+          "worse": 55,
+          "equal": 1384
+        }
+      }
+    },
+    "diy.stackexchange.com": {
+      "posts": 412,
+      "quality": {
+        "before": {
+          "ridge_before": 0.2512774310649119,
+          "rank_probability": 0.25845992559535536,
+          "ridge_after": 0.24791312172250463,
+          "legacy": 0.24702738066236496
+        },
+        "after": {
+          "ridge_before": 0.255460727809271,
+          "rank_probability": 0.26465183598410996,
+          "ridge_after": 0.2546041564064357,
+          "legacy": 0.2641608101270871
+        },
+        "mse": {
+          "ridge_before": 0.01829586774183574,
+          "rank_probability": 0.020182510115870883,
+          "ridge_after": 0.01831834144254077,
+          "legacy": 0.01791996189187945
+        }
+      },
+      "contrasts": {
+        "rank_probability_vs_ridge_before_after": {
+          "delta": 0.009191108174838952,
+          "ci95": [
+            -0.003060424469461735,
+            0.02284775952105756
+          ],
+          "better": 17,
+          "worse": 12,
+          "equal": 383
+        },
+        "rank_probability_vs_ridge_before_before": {
+          "delta": 0.007182494530443441,
+          "ci95": [
+            -0.002577477770691587,
+            0.017147315553691218
+          ],
+          "better": 18,
+          "worse": 7,
+          "equal": 387
+        },
+        "rank_probability_vs_ridge_before_mse": {
+          "delta": 0.0018866423740351449,
+          "ci95": [
+            0.00029526667417055817,
+            0.003598169889739267
+          ],
+          "better": 194,
+          "worse": 218,
+          "equal": 0
+        },
+        "rank_probability_vs_ridge_after_after": {
+          "delta": 0.010047679577674277,
+          "ci95": [
+            -0.0021185512383555655,
+            0.022714255350390185
+          ],
+          "better": 18,
+          "worse": 8,
+          "equal": 386
+        },
+        "ridge_before_vs_ridge_after_after": {
+          "delta": 0.0008565714028353278,
+          "ci95": [
+            -0.010921793338542376,
+            0.011564409542457021
+          ],
+          "better": 13,
+          "worse": 8,
+          "equal": 391
+        },
+        "rank_probability_vs_legacy_after": {
+          "delta": 0.0004910258570228333,
+          "ci95": [
+            -0.013220666235013445,
+            0.013317551802262828
+          ],
+          "better": 15,
+          "worse": 12,
+          "equal": 385
+        },
+        "ridge_before_vs_legacy_after": {
+          "delta": -0.008700082317816117,
+          "ci95": [
+            -0.02635470729660269,
+            0.007691571668578242
+          ],
+          "better": 22,
+          "worse": 25,
+          "equal": 365
+        }
+      }
+    }
+  },
+  "full": {
+    "posts": 1915,
+    "quality": {
+      "before": {
+        "ridge_before": 0.23453838954788273,
+        "rank_probability": 0.2318749398830274,
+        "ridge_after": 0.23215654448611397,
+        "legacy": 0.22770320546680153
+      },
+      "after": {
+        "ridge_before": 0.24573906873151855,
+        "rank_probability": 0.24551033107458603,
+        "ridge_after": 0.24605374618582856,
+        "legacy": 0.24165255783349454
+      },
+      "mse": {
+        "ridge_before": 0.015485202178826003,
+        "rank_probability": 0.01752022967775433,
+        "ridge_after": 0.015871652626570545,
+        "legacy": 0.016104476651133463
+      }
+    },
+    "contrasts": {
+      "rank_probability_vs_ridge_before_after": {
+        "delta": -0.00022873765693250206,
+        "ci95": [
+          -0.0066941506906159545,
+          0.006151815799879355
+        ],
+        "better": 74,
+        "worse": 60,
+        "equal": 1781
+      },
+      "rank_probability_vs_ridge_before_before": {
+        "delta": -0.002663449664855316,
+        "ci95": [
+          -0.008209881755245231,
+          0.0027645230079480164
+        ],
+        "better": 60,
+        "worse": 55,
+        "equal": 1800
+      },
+      "rank_probability_vs_ridge_before_mse": {
+        "delta": 0.0020350274989283245,
+        "ci95": [
+          0.0012608106848302665,
+          0.0028260400091349273
+        ],
+        "better": 911,
+        "worse": 1003,
+        "equal": 1
+      },
+      "rank_probability_vs_ridge_after_after": {
+        "delta": -0.0005434151112425444,
+        "ci95": [
+          -0.007102102805217791,
+          0.005888733610466734
+        ],
+        "better": 84,
+        "worse": 65,
+        "equal": 1766
+      },
+      "ridge_before_vs_ridge_after_after": {
+        "delta": -0.0003146774543100425,
+        "ci95": [
+          -0.004798758111805081,
+          0.003999136005427359
+        ],
+        "better": 41,
+        "worse": 35,
+        "equal": 1839
+      },
+      "rank_probability_vs_legacy_after": {
+        "delta": 0.003857773241091515,
+        "ci95": [
+          -0.0022660901007576636,
+          0.00971018108932329
+        ],
+        "better": 69,
+        "worse": 49,
+        "equal": 1797
+      },
+      "ridge_before_vs_legacy_after": {
+        "delta": 0.004086510898024017,
+        "ci95": [
+          -0.0032261143176211438,
+          0.011253219701647155
+        ],
+        "better": 84,
+        "worse": 78,
+        "equal": 1753
+      }
+    }
+  },
+  "full_minus_without_group": {
+    "bm25_rank": {
+      "before": {
+        "ridge_before": {
+          "delta": 0.004654091536564182,
+          "ci95": [
+            0.0009655142684686785,
+            0.008453061745335833
+          ],
+          "better": 39,
+          "worse": 23,
+          "equal": 1853
+        },
+        "rank_probability": {
+          "delta": 0.0163916118823617,
+          "ci95": [
+            0.009815126838435466,
+            0.023106694831230765
+          ],
+          "better": 106,
+          "worse": 59,
+          "equal": 1750
+        }
+      },
+      "after": {
+        "ridge_before": {
+          "delta": 0.002098537842039533,
+          "ci95": [
+            -0.0024336577996885464,
+            0.006691433016707751
+          ],
+          "better": 41,
+          "worse": 31,
+          "equal": 1843
+        },
+        "rank_probability": {
+          "delta": 0.016840040093805124,
+          "ci95": [
+            0.008418631134108564,
+            0.024955507036148065
+          ],
+          "better": 134,
+          "worse": 77,
+          "equal": 1704
+        }
+      }
+    },
+    "original_results": {
+      "before": {
+        "ridge_before": {
+          "delta": 0.0017255798013435279,
+          "ci95": [
+            -0.0015312284392776166,
+            0.005044765013701054
+          ],
+          "better": 26,
+          "worse": 21,
+          "equal": 1868
+        },
+        "rank_probability": {
+          "delta": -0.002355815460513582,
+          "ci95": [
+            -0.005195168271164968,
+            0.00027105785470113816
+          ],
+          "better": 11,
+          "worse": 17,
+          "equal": 1887
+        }
+      },
+      "after": {
+        "ridge_before": {
+          "delta": 0.002370492055059304,
+          "ci95": [
+            -0.00202770897015976,
+            0.00671671307695396
+          ],
+          "better": 25,
+          "worse": 25,
+          "equal": 1865
+        },
+        "rank_probability": {
+          "delta": -0.002474718309639729,
+          "ci95": [
+            -0.005510064203828723,
+            0.0002479491386362465
+          ],
+          "better": 11,
+          "worse": 17,
+          "equal": 1887
+        }
+      }
+    },
+    "document_content": {
+      "before": {
+        "ridge_before": {
+          "delta": 0.004131293174206473,
+          "ci95": [
+            -0.0008529633267999606,
+            0.008962254214782103
+          ],
+          "better": 60,
+          "worse": 42,
+          "equal": 1813
+        },
+        "rank_probability": {
+          "delta": 0.009917182422459937,
+          "ci95": [
+            0.005131103346671719,
+            0.01474903792973799
+          ],
+          "better": 56,
+          "worse": 20,
+          "equal": 1839
+        }
+      },
+      "after": {
+        "ridge_before": {
+          "delta": -0.001763936864946835,
+          "ci95": [
+            -0.00758167791025816,
+            0.004114917946507577
+          ],
+          "better": 60,
+          "worse": 66,
+          "equal": 1789
+        },
+        "rank_probability": {
+          "delta": 0.008780132850449469,
+          "ci95": [
+            0.0024913248187265623,
+            0.014987270936726643
+          ],
+          "better": 65,
+          "worse": 37,
+          "equal": 1813
+        }
+      }
+    },
+    "new_question_words": {
+      "before": {
+        "ridge_before": {
+          "delta": 0.00022637411148758303,
+          "ci95": [
+            -0.0023878690798810097,
+            0.002863741036894679
+          ],
+          "better": 19,
+          "worse": 19,
+          "equal": 1877
+        },
+        "rank_probability": {
+          "delta": 0.0016029879412557734,
+          "ci95": [
+            -0.0020114186910326704,
+            0.005195287020684298
+          ],
+          "better": 35,
+          "worse": 21,
+          "equal": 1859
+        }
+      },
+      "after": {
+        "ridge_before": {
+          "delta": -0.0005900949679357861,
+          "ci95": [
+            -0.004680208018417223,
+            0.003404263998666618
+          ],
+          "better": 20,
+          "worse": 31,
+          "equal": 1864
+        },
+        "rank_probability": {
+          "delta": 0.0023624012793700593,
+          "ci95": [
+            -0.0023779888363407256,
+            0.007184461396135985
+          ],
+          "better": 39,
+          "worse": 26,
+          "equal": 1850
+        }
+      }
+    }
+  }
+}

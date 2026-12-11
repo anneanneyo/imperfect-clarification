@@ -204,6 +204,26 @@ python experiments/pre_reply_quality.py score "$forum_cache" --verify
 
 Последняя команда также сверяет признаки и исходы прежних обучающих примеров. Подготовленные индексы и признаки остаются во внешнем кеше.
 
+### Разбор признаков найденных документов
+
+Для [сравнения при одинаковых признаках](research/DOCUMENT_FEATURES.md) используй кеш предыдущей проверки. Версия с отбором признаков сохраняется в `results/document_feature_ablation/development.json` до чтения результатов новых сайтов.
+
+```bash
+python experiments/document_feature_ablation.py development "$forum_cache" --verify
+revision=0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c
+for forum in electronics.stackexchange.com diy.stackexchange.com; do
+  mkdir -p "$forum_cache/$forum-xml"
+  curl --fail --location --continue-at - \
+    "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/$revision/$forum.7z" \
+    -o "$forum_cache/$forum.7z"
+  bsdtar -xf "$forum_cache/$forum.7z" -C "$forum_cache/$forum-xml" Posts.xml Comments.xml PostHistory.xml
+  python experiments/document_feature_ablation.py prepare "$forum" "$forum_cache/$forum.7z" \
+    "$forum_cache/$forum-xml" "$forum_cache"
+  python experiments/document_feature_ablation.py measure "$forum_cache" "$forum"
+done
+python experiments/document_feature_ablation.py score "$forum_cache" --verify
+```
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:
