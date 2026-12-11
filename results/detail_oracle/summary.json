@@ -1,0 +1,325 @@
+{
+  "full_reply": {
+    "posts": 47,
+    "mean": {
+      "direct": 0.21527801477129657,
+      "semantic": 0.21249227533360596,
+      "known_detail": 0.21249227533360596,
+      "prioritize_detail": 0.21249227533360596,
+      "best_observed": 0.34771343767565555
+    },
+    "vs_direct": {
+      "semantic": {
+        "delta": -0.0027857394376905858,
+        "ci95": [
+          -0.04027211193009304,
+          0.031914893617021274
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 45
+      },
+      "known_detail": {
+        "delta": -0.0027857394376905858,
+        "ci95": [
+          -0.04027211193009304,
+          0.031914893617021274
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 45
+      },
+      "prioritize_detail": {
+        "delta": -0.0027857394376905858,
+        "ci95": [
+          -0.04027211193009304,
+          0.031914893617021274
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 45
+      },
+      "best_observed": {
+        "delta": 0.132435422904359,
+        "ci95": [
+          0.055977228799392716,
+          0.22040207487685434
+        ],
+        "better": 10,
+        "worse": 0,
+        "equal": 37
+      }
+    },
+    "known_detail_vs_semantic": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "equal": 47
+    }
+  },
+  "by_site": {
+    "gis.stackexchange.com": {
+      "posts": 24,
+      "mean": {
+        "direct": 0.21325277892712238,
+        "semantic": 0.1869640391949783,
+        "known_detail": 0.1869640391949783,
+        "prioritize_detail": 0.1869640391949783,
+        "best_observed": 0.3504404925633488
+      },
+      "vs_direct": {
+        "semantic": {
+          "delta": -0.026288739732144063,
+          "ci95": [
+            -0.07886621919643219,
+            0.0
+          ],
+          "better": 0,
+          "worse": 1,
+          "equal": 23
+        },
+        "known_detail": {
+          "delta": -0.026288739732144063,
+          "ci95": [
+            -0.07886621919643219,
+            0.0
+          ],
+          "better": 0,
+          "worse": 1,
+          "equal": 23
+        },
+        "prioritize_detail": {
+          "delta": -0.026288739732144063,
+          "ci95": [
+            -0.07886621919643219,
+            0.0
+          ],
+          "better": 0,
+          "worse": 1,
+          "equal": 23
+        },
+        "best_observed": {
+          "delta": 0.13718771363622642,
+          "ci95": [
+            0.027565640570749044,
+            0.2743754272724529
+          ],
+          "better": 5,
+          "worse": 0,
+          "equal": 19
+        }
+      },
+      "known_detail_vs_semantic": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "equal": 24
+      }
+    },
+    "webapps.stackexchange.com": {
+      "posts": 23,
+      "mean": {
+        "direct": 0.21739130434782608,
+        "semantic": 0.2391304347826087,
+        "known_detail": 0.2391304347826087,
+        "prioritize_detail": 0.2391304347826087,
+        "best_observed": 0.3448678151841495
+      },
+      "vs_direct": {
+        "semantic": {
+          "delta": 0.021739130434782608,
+          "ci95": [
+            0.0,
+            0.06521739130434782
+          ],
+          "better": 1,
+          "worse": 0,
+          "equal": 22
+        },
+        "known_detail": {
+          "delta": 0.021739130434782608,
+          "ci95": [
+            0.0,
+            0.06521739130434782
+          ],
+          "better": 1,
+          "worse": 0,
+          "equal": 22
+        },
+        "prioritize_detail": {
+          "delta": 0.021739130434782608,
+          "ci95": [
+            0.0,
+            0.06521739130434782
+          ],
+          "better": 1,
+          "worse": 0,
+          "equal": 22
+        },
+        "best_observed": {
+          "delta": 0.12747651083632344,
+          "ci95": [
+            0.02743172841615033,
+            0.2475573589729719
+          ],
+          "better": 5,
+          "worse": 0,
+          "equal": 18
+        }
+      },
+      "known_detail_vs_semantic": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "equal": 23
+      }
+    }
+  },
+  "detail_only": {
+    "posts": 47,
+    "mean": {
+      "direct": 0.2159300492425532,
+      "semantic": 0.21314430980425533,
+      "known_detail": 0.21314430980425533,
+      "prioritize_detail": 0.21314430980425533,
+      "best_observed": 0.31222514282978725
+    },
+    "vs_direct": {
+      "semantic": {
+        "delta": -0.002785739438297873,
+        "ci95": [
+          -0.0402721119319149,
+          0.031914893617021274
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 45
+      },
+      "known_detail": {
+        "delta": -0.002785739438297873,
+        "ci95": [
+          -0.0402721119319149,
+          0.031914893617021274
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 45
+      },
+      "prioritize_detail": {
+        "delta": -0.002785739438297873,
+        "ci95": [
+          -0.0402721119319149,
+          0.031914893617021274
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 45
+      },
+      "best_observed": {
+        "delta": 0.09629509358723405,
+        "ci95": [
+          0.036221352759574464,
+          0.16848209913617024
+        ],
+        "better": 8,
+        "worse": 0,
+        "equal": 39
+      }
+    },
+    "known_detail_vs_semantic": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "equal": 47
+    }
+  },
+  "detail_present": {
+    "posts": 44,
+    "mean": {
+      "direct": 0.2185924248693395,
+      "semantic": 0.21561674865180638,
+      "known_detail": 0.21561674865180638,
+      "prioritize_detail": 0.21561674865180638,
+      "best_observed": 0.36005753569899573
+    },
+    "vs_direct": {
+      "semantic": {
+        "delta": -0.0029756762175331256,
+        "ci95": [
+          -0.04301793774350847,
+          0.03409090909090909
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 42
+      },
+      "known_detail": {
+        "delta": -0.0029756762175331256,
+        "ci95": [
+          -0.04301793774350847,
+          0.03409090909090909
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 42
+      },
+      "prioritize_detail": {
+        "delta": -0.0029756762175331256,
+        "ci95": [
+          -0.04301793774350847,
+          0.03409090909090909
+        ],
+        "better": 1,
+        "worse": 1,
+        "equal": 42
+      },
+      "best_observed": {
+        "delta": 0.1414651108296562,
+        "ci95": [
+          0.059640471433180346,
+          0.23376809257549452
+        ],
+        "better": 10,
+        "worse": 0,
+        "equal": 34
+      }
+    },
+    "known_detail_vs_semantic": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "equal": 44
+    }
+  },
+  "detail_selected": {
+    "direct": 0.7021276595744681,
+    "semantic": 0.6808510638297872,
+    "known_detail": 0.7659574468085106,
+    "prioritize_detail": 0.9361702127659575,
+    "best_observed": 0.6914893617021277
+  },
+  "known_detail_switches": {
+    "direct": 6,
+    "semantic": 6
+  }
+}
