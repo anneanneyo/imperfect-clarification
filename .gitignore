@@ -8,6 +8,8 @@ __pycache__/
 .cache/
 *.safetensors
 *.gguf
+*.egg-info/
+checkpoint4.sqlite3
 
 /results/channel_shift_pilot/per_task.csv
 /results/channel_shift_pilot_scalar/per_task.csv
