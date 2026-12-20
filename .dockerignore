@@ -16,4 +16,6 @@
 !results/semantic_replies/summary.json
 **/__pycache__
 **/*.pyc
+**/._*
+**/.DS_Store
 .env*
