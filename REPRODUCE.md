@@ -224,6 +224,25 @@ done
 python experiments/document_feature_ablation.py score "$forum_cache" --verify
 ```
 
+### Перенос при разной доступности ответа
+
+[Проверка](research/REPLY_AVAILABILITY_TRANSFER.md) использует веса из разбора признаков документов и прежней модели с BM25. Добавь три форума в тот же внешний кеш.
+
+```bash
+revision=0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c
+for forum in wordpress.stackexchange.com gamedev.stackexchange.com raspberrypi.stackexchange.com; do
+  mkdir -p "$forum_cache/$forum-xml"
+  curl --fail --location --continue-at - \
+    "https://huggingface.co/datasets/flax-sentence-embeddings/stackexchange_xml/resolve/$revision/$forum.7z" \
+    -o "$forum_cache/$forum.7z"
+  bsdtar -xf "$forum_cache/$forum.7z" -C "$forum_cache/$forum-xml" Posts.xml Comments.xml PostHistory.xml
+  python experiments/reply_availability_transfer.py prepare "$forum" "$forum_cache/$forum.7z" \
+    "$forum_cache/$forum-xml" "$forum_cache"
+  python experiments/reply_availability_transfer.py measure "$forum_cache" "$forum"
+done
+python experiments/reply_availability_transfer.py score "$forum_cache" --verify
+```
+
 ## Проверка исполнителя E027
 
 Из корня репозитория, Python 3.9+:

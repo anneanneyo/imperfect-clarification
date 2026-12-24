@@ -1,0 +1,573 @@
+{
+  "source_models": {
+    "results/document_feature_ablation/development.json": "aa3ac28da3b549835f58de69835c4f80d53b77c5f2a74f5047cb87a437ff68cd",
+    "results/semantic_replies/summary.json": "32c979745a6d408a50938d3bf52cbc0a8b6c522759ce0c4b161430cfa37aff4b"
+  },
+  "feature_groups": [
+    "bm25_rank",
+    "document_content",
+    "new_question_words"
+  ],
+  "noninferiority_margin": 0.005,
+  "sources": {
+    "wordpress.stackexchange.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "476ebbf5c994d02215692ffac1449c25bad8ecbe5301477ba83aa2132c9de057",
+      "xml_sha256": {
+        "Posts.xml": "25a00e5cce3a2ca79f9817c24511afb317b470f31b7400ef69cf7b1c3deeeda7",
+        "Comments.xml": "fc90ffe815de9bf11e2c874b1640fcdf45b4bf995dc34bd472702c08bfe5335a",
+        "PostHistory.xml": "33d4ba68e3c3bf3d6053a7d13cc8ddc789065709750222424faff90d615b6203"
+      },
+      "solutions": 50214,
+      "eligible_posts": 868,
+      "recorded_replies": 1917
+    },
+    "gamedev.stackexchange.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "abc0716a6f48875af9f03bf70fd3f9a093f68faeb4b2598376309b93720f0151",
+      "xml_sha256": {
+        "Posts.xml": "a1cb3499f43afc83502d35c3e82b5d521f3b52807fedcef7fd709ca56aba4661",
+        "Comments.xml": "bc562ddc28eb5e4db6c73f473c9566ef1c49a9d2696e14c6007a10284c168aec",
+        "PostHistory.xml": "28e88574735514d4f6ea49a77f80ce66ffa04378289250519f6a617e7182a054"
+      },
+      "solutions": 27491,
+      "eligible_posts": 594,
+      "recorded_replies": 1306
+    },
+    "raspberrypi.stackexchange.com": {
+      "revision": "0bea7f6680d8ce12e1bfa6d8762d62ac3d44fd1c",
+      "archive_sha256": "83eb44b0da6f7fd7229cfe00697391322305a4239ab06ae2ea619e8d656cf6f2",
+      "xml_sha256": {
+        "Posts.xml": "f51581b62bb1efa314773689d1f48a7568d012267da0103b1715ca198fa70b96",
+        "Comments.xml": "22825ab27e0e93515ce8266a444e893b50edac5a420e103e27aa96059ae324a5",
+        "PostHistory.xml": "832227ddd6afd3bec6a6dc54eb89508a08fea65c326c25c384359348afa754e2"
+      },
+      "solutions": 12148,
+      "eligible_posts": 262,
+      "recorded_replies": 589
+    }
+  },
+  "excluded_titles": {
+    "wordpress.stackexchange.com": 0,
+    "gamedev.stackexchange.com": 0,
+    "raspberrypi.stackexchange.com": 0
+  },
+  "all": {
+    "posts": 1724,
+    "recorded_replies": 3812,
+    "quality": {
+      "before": {
+        "ridge_before": 0.27621551996889443,
+        "rank_probability": 0.2765596172550419,
+        "ridge_after": 0.2736016199054815,
+        "legacy": 0.2691956649277037
+      },
+      "half_available": {
+        "ridge_before": 0.28100513150913026,
+        "rank_probability": 0.2823133990884825,
+        "ridge_after": 0.28128336724858266,
+        "legacy": 0.27563097894420063
+      },
+      "after": {
+        "ridge_before": 0.2857947430493661,
+        "rank_probability": 0.2880671809219232,
+        "ridge_after": 0.28896511459168384,
+        "legacy": 0.2820662929606975
+      },
+      "reply_change": {
+        "ridge_before": 0.00957922308047169,
+        "rank_probability": 0.011507563666881259,
+        "ridge_after": 0.01536349468620232,
+        "legacy": 0.012870628032993835
+      }
+    },
+    "rank_probability_minus_ridge_before": {
+      "before": {
+        "delta": 0.0003440972861474828,
+        "ci95": [
+          -0.004688073411092869,
+          0.005440155484850866
+        ],
+        "better": 49,
+        "worse": 46,
+        "equal": 1629
+      },
+      "half_available": {
+        "delta": 0.0013082675793522664,
+        "ci95": [
+          -0.004117910263443729,
+          0.006583219066379631
+        ],
+        "better": 73,
+        "worse": 61,
+        "equal": 1590
+      },
+      "after": {
+        "delta": 0.0022724378725570513,
+        "ci95": [
+          -0.00467042196965388,
+          0.009076512383934296
+        ],
+        "better": 69,
+        "worse": 56,
+        "equal": 1599
+      },
+      "reply_change": {
+        "delta": 0.0019283405864095697,
+        "ci95": [
+          -0.0035067775529641844,
+          0.007442429159106813
+        ],
+        "better": 63,
+        "worse": 60,
+        "equal": 1601
+      }
+    },
+    "rank_probability_after_vs_controls": {
+      "ridge_after": {
+        "delta": -0.0008979336697606437,
+        "ci95": [
+          -0.0074446417032763895,
+          0.005555986535103022
+        ],
+        "better": 66,
+        "worse": 58,
+        "equal": 1600
+      },
+      "legacy": {
+        "delta": 0.0060008879612256285,
+        "ci95": [
+          -0.0004552676146134152,
+          0.01228397045875876
+        ],
+        "better": 70,
+        "worse": 44,
+        "equal": 1610
+      }
+    }
+  },
+  "by_site": {
+    "wordpress.stackexchange.com": {
+      "posts": 868,
+      "recorded_replies": 1917,
+      "quality": {
+        "before": {
+          "ridge_before": 0.25918426851146475,
+          "rank_probability": 0.2541643193885501,
+          "ridge_after": 0.25627552292949574,
+          "legacy": 0.2527940001116644
+        },
+        "half_available": {
+          "ridge_before": 0.2658829834747424,
+          "rank_probability": 0.26072141496444634,
+          "ridge_after": 0.2658625333763552,
+          "legacy": 0.2608323099794031
+        },
+        "after": {
+          "ridge_before": 0.27258169843802,
+          "rank_probability": 0.26727851054034263,
+          "ridge_after": 0.27544954382321457,
+          "legacy": 0.2688706198471417
+        },
+        "reply_change": {
+          "ridge_before": 0.013397429926555182,
+          "rank_probability": 0.01311419115179249,
+          "ridge_after": 0.019174020893718863,
+          "legacy": 0.0160766197354773
+        }
+      },
+      "rank_probability_minus_ridge_before": {
+        "before": {
+          "delta": -0.0050199491229146725,
+          "ci95": [
+            -0.011074006494783928,
+            0.0008910617606864095
+          ],
+          "better": 14,
+          "worse": 24,
+          "equal": 830
+        },
+        "half_available": {
+          "delta": -0.005161568510296017,
+          "ci95": [
+            -0.012313546312396157,
+            0.0015511594489959002
+          ],
+          "better": 24,
+          "worse": 27,
+          "equal": 817
+        },
+        "after": {
+          "delta": -0.005303187897677362,
+          "ci95": [
+            -0.014396879159501335,
+            0.003591418044452628
+          ],
+          "better": 20,
+          "worse": 26,
+          "equal": 822
+        },
+        "reply_change": {
+          "delta": -0.0002832387747626906,
+          "ci95": [
+            -0.006791869849868714,
+            0.006205832676193821
+          ],
+          "better": 21,
+          "worse": 24,
+          "equal": 823
+        }
+      },
+      "rank_probability_after_vs_controls": {
+        "ridge_after": {
+          "delta": -0.008171033282872006,
+          "ci95": [
+            -0.01725485689006812,
+            0.0005626303964945943
+          ],
+          "better": 19,
+          "worse": 28,
+          "equal": 821
+        },
+        "legacy": {
+          "delta": -0.0015921093067991362,
+          "ci95": [
+            -0.009435279638503739,
+            0.006074738714150383
+          ],
+          "better": 23,
+          "worse": 19,
+          "equal": 826
+        }
+      }
+    },
+    "gamedev.stackexchange.com": {
+      "posts": 594,
+      "recorded_replies": 1306,
+      "quality": {
+        "before": {
+          "ridge_before": 0.3100519317779672,
+          "rank_probability": 0.3112644738717699,
+          "ridge_after": 0.3038778730935377,
+          "legacy": 0.29611773017048676
+        },
+        "half_available": {
+          "ridge_before": 0.31197717377033846,
+          "rank_probability": 0.3148631845801273,
+          "ridge_after": 0.30922275565146884,
+          "legacy": 0.29937500853611493
+        },
+        "after": {
+          "ridge_before": 0.31390241576270966,
+          "rank_probability": 0.31846189528848473,
+          "ridge_after": 0.3145676382094,
+          "legacy": 0.3026322869017432
+        },
+        "reply_change": {
+          "ridge_before": 0.0038504839847425267,
+          "rank_probability": 0.007197421416714753,
+          "ridge_after": 0.010689765115862308,
+          "legacy": 0.00651455673125645
+        }
+      },
+      "rank_probability_minus_ridge_before": {
+        "before": {
+          "delta": 0.0012125420938027878,
+          "ci95": [
+            -0.008598421223430143,
+            0.011126919560143111
+          ],
+          "better": 20,
+          "worse": 16,
+          "equal": 558
+        },
+        "half_available": {
+          "delta": 0.002886010809788901,
+          "ci95": [
+            -0.006700196773533006,
+            0.012627801220805373
+          ],
+          "better": 28,
+          "worse": 23,
+          "equal": 543
+        },
+        "after": {
+          "delta": 0.004559479525775015,
+          "ci95": [
+            -0.007089370147491917,
+            0.01644005021064345
+          ],
+          "better": 27,
+          "worse": 20,
+          "equal": 547
+        },
+        "reply_change": {
+          "delta": 0.003346937431972226,
+          "ci95": [
+            -0.006425484808848917,
+            0.013372980770000842
+          ],
+          "better": 27,
+          "worse": 20,
+          "equal": 547
+        }
+      },
+      "rank_probability_after_vs_controls": {
+        "ridge_after": {
+          "delta": 0.0038942570790846845,
+          "ci95": [
+            -0.007919531881531904,
+            0.015572385903092253
+          ],
+          "better": 29,
+          "worse": 19,
+          "equal": 546
+        },
+        "legacy": {
+          "delta": 0.01582960838674151,
+          "ci95": [
+            0.004302564223723683,
+            0.028092015080384516
+          ],
+          "better": 32,
+          "worse": 15,
+          "equal": 547
+        }
+      }
+    },
+    "raspberrypi.stackexchange.com": {
+      "posts": 262,
+      "recorded_replies": 589,
+      "quality": {
+        "before": {
+          "ridge_before": 0.2559265797034736,
+          "rank_probability": 0.2720727230480894,
+          "ridge_after": 0.26236100075071145,
+          "legacy": 0.26249695617239444
+        },
+        "half_available": {
+          "ridge_before": 0.26088540399268395,
+          "rank_probability": 0.2800510694611025,
+          "ridge_after": 0.2690287378202584,
+          "legacy": 0.2708267464398004
+        },
+        "after": {
+          "ridge_before": 0.2658442282818943,
+          "rank_probability": 0.2880294158741155,
+          "ridge_after": 0.2756964748898054,
+          "legacy": 0.27915653670720647
+        },
+        "reply_change": {
+          "ridge_before": 0.009917648578420738,
+          "rank_probability": 0.01595669282602612,
+          "ridge_after": 0.013335474139093957,
+          "legacy": 0.016659580534812004
+        }
+      },
+      "rank_probability_minus_ridge_before": {
+        "before": {
+          "delta": 0.0161461433446158,
+          "ci95": [
+            0.0017542072234518408,
+            0.03206379639422338
+          ],
+          "better": 15,
+          "worse": 6,
+          "equal": 241
+        },
+        "half_available": {
+          "delta": 0.019165665468418486,
+          "ci95": [
+            0.004419865219321605,
+            0.035363488853286544
+          ],
+          "better": 21,
+          "worse": 11,
+          "equal": 230
+        },
+        "after": {
+          "delta": 0.02218518759222118,
+          "ci95": [
+            0.0026965301326718188,
+            0.04316665465162598
+          ],
+          "better": 22,
+          "worse": 10,
+          "equal": 230
+        },
+        "reply_change": {
+          "delta": 0.006039044247605385,
+          "ci95": [
+            -0.01168513482030192,
+            0.02462324676283641
+          ],
+          "better": 15,
+          "worse": 16,
+          "equal": 231
+        }
+      },
+      "rank_probability_after_vs_controls": {
+        "ridge_after": {
+          "delta": 0.012332940984310113,
+          "ci95": [
+            -0.005650502310452994,
+            0.030977724088594373
+          ],
+          "better": 18,
+          "worse": 11,
+          "equal": 233
+        },
+        "legacy": {
+          "delta": 0.008872879166909079,
+          "ci95": [
+            -0.011430743659698686,
+            0.029153305230194902
+          ],
+          "better": 15,
+          "worse": 10,
+          "equal": 237
+        }
+      }
+    }
+  },
+  "uncertainty_screen": {
+    "posts": 213,
+    "recorded_replies": 495,
+    "quality": {
+      "before": {
+        "ridge_before": 0.25255519643953406,
+        "rank_probability": 0.25818049553331746,
+        "ridge_after": 0.24404212697639202,
+        "legacy": 0.2292825363055377
+      },
+      "half_available": {
+        "ridge_before": 0.25796673059568404,
+        "rank_probability": 0.26405008416284,
+        "ridge_after": 0.2475715311939816,
+        "legacy": 0.23640847766082784
+      },
+      "after": {
+        "ridge_before": 0.263378264751834,
+        "rank_probability": 0.2699196727923625,
+        "ridge_after": 0.25110093541157114,
+        "legacy": 0.24353441901611797
+      },
+      "reply_change": {
+        "ridge_before": 0.010823068312299908,
+        "rank_probability": 0.011739177259045042,
+        "ridge_after": 0.007058808435179117,
+        "legacy": 0.014251882710580298
+      }
+    },
+    "rank_probability_minus_ridge_before": {
+      "before": {
+        "delta": 0.005625299093783374,
+        "ci95": [
+          -0.010146914783595144,
+          0.02180555557433355
+        ],
+        "better": 6,
+        "worse": 2,
+        "equal": 205
+      },
+      "half_available": {
+        "delta": 0.00608335356715594,
+        "ci95": [
+          -0.010631773229663789,
+          0.023245028541011757
+        ],
+        "better": 7,
+        "worse": 6,
+        "equal": 200
+      },
+      "after": {
+        "delta": 0.006541408040528508,
+        "ci95": [
+          -0.013386176288673864,
+          0.027506861563895188
+        ],
+        "better": 6,
+        "worse": 6,
+        "equal": 201
+      },
+      "reply_change": {
+        "delta": 0.000916108946745134,
+        "ci95": [
+          -0.011507185376527632,
+          0.015276180417867921
+        ],
+        "better": 3,
+        "worse": 7,
+        "equal": 203
+      }
+    },
+    "rank_probability_after_vs_controls": {
+      "ridge_after": {
+        "delta": 0.018818737380791345,
+        "ci95": [
+          -0.0021605147493874506,
+          0.04120516621414167
+        ],
+        "better": 12,
+        "worse": 5,
+        "equal": 196
+      },
+      "legacy": {
+        "delta": 0.02638525377624452,
+        "ci95": [
+          0.01109124950866184,
+          0.045073637941188384
+        ],
+        "better": 12,
+        "worse": 1,
+        "equal": 200
+      }
+    }
+  },
+  "previous_and_current_test": {
+    "previous_posts": 1915,
+    "new_posts": 1724,
+    "rank_probability_minus_ridge_before": {
+      "before": {
+        "delta": 0.0009092029512828411,
+        "ci95": [
+          -0.00248843547544555,
+          0.004299591769000233
+        ],
+        "better": 106,
+        "worse": 87,
+        "equal": 3446
+      },
+      "half_available": {
+        "delta": 0.0022075869287725494,
+        "ci95": [
+          -0.0012620763669086287,
+          0.005693142076185065
+        ],
+        "better": 143,
+        "worse": 121,
+        "equal": 3375
+      },
+      "after": {
+        "delta": 0.003505970906262258,
+        "ci95": [
+          -0.0009335307276311653,
+          0.007825436595052932
+        ],
+        "better": 135,
+        "worse": 104,
+        "equal": 3400
+      },
+      "reply_change": {
+        "delta": 0.002596767954979417,
+        "ci95": [
+          -0.0009546580378513272,
+          0.006131602844218986
+        ],
+        "better": 129,
+        "worse": 112,
+        "equal": 3398
+      }
+    }
+  }
+}
