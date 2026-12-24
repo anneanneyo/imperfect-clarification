@@ -2,6 +2,62 @@
 
 Исследуем, как выбирать уточняющий вопрос по его влиянию на конечное решение. Пользователь может раскрыть только часть предпочтений или ответить «не знаю». Основная гипотеза — раздельная модель цели пользователя и возможного ответа лучше переносится на новые условия общения, чем прямое предсказание пользы вопроса. Планируем сравнение при одинаковом числе уточнений.
 
+## Чекпойнт 4 — исследовательский API
+
+Сервис FastAPI показывает сохранённые эксперименты по выбору уточняющих вопросов. Их параметры, версии данных и метрики хранятся в PostgreSQL. `POST /forward` оценивает вопросы с помощью обученного ridge. Через `POST /experiments` можно заново посчитать NDCG@10 и MSE из сохранённой выдачи и получить отдельную запись в БД.
+
+Скопируй `.env.example` и заполни `API_PASSWORD`, `JWT_SECRET`, `POSTGRES_PASSWORD` тремя разными случайными строками. Например, для каждого значения выполни `openssl rand -hex 32`.
+
+```bash
+cp .env.example .env
+# Заполни три значения в .env.
+docker compose up --build --wait
+curl -fsS http://localhost:8000/info
+curl -fsS http://localhost:8000/health
+```
+
+Swagger UI открывается по адресу [http://localhost:8000/docs](http://localhost:8000/docs). При запуске Alembic применяет миграции, затем сервис загружает две архивные записи. PostgreSQL хранит их и последующие запуски в отдельном томе.
+
+| Маршрут | Что делает |
+|---|---|
+| `GET /info`, `GET /health` | Описание исследования и готовность базы |
+| `GET /experiments` | Список запусков с параметрами и версиями данных |
+| `GET /experiments/{experiment_id}/metrics` | NDCG@10 и MSE в целом и по форумам |
+| `GET /models/compare` | Две оценки на одной выборке и разница между ними |
+| `GET /models`, `POST /forward` | Порядок входных признаков и прогноз ridge |
+| `POST /token` | Выдача JWT |
+| `POST /experiments` | Повторный расчёт по сохранённой выдаче, доступ по JWT |
+
+```bash
+curl -fsS http://localhost:8000/experiments
+curl -fsS 'http://localhost:8000/experiments/document-feature-ablation/metrics?scope=all'
+curl -fsS 'http://localhost:8000/models/compare?experiment_id=document-feature-ablation&left=legacy&right=rank_probability'
+curl -fsS http://localhost:8000/forward \
+  -H 'Content-Type: application/json' --data @service/forward-example.json
+```
+
+В примере для `/forward` два вопроса из ветки №8387 Electrical Engineering. Для каждого передаём 26 признаков текста и BM25 в порядке из `GET /models`. Модель центрирует входы по вопросам внутри ветки и возвращает относительные оценки. В примере лидирует `q2`.
+
+Для нового расчёта в Swagger вызови `POST /token` с именем и паролем из `.env`. Вставь полученный `access_token` в **Authorize**, затем вызови `POST /experiments` с телом `{"scope":"all"}`. Ответ `201` содержит идентификатор нового запуска. Заголовок `Location` ведёт к его метрикам. Для отдельного форума передай `electronics.stackexchange.com` или `diy.stackexchange.com` в поле `scope`.
+
+Проверки из корня репозитория в отдельном окружении Python 3.12:
+
+```bash
+python -m pip install -e '.[dev]'
+ruff check
+mypy
+pytest
+```
+
+Для локального запуска с SQLite используй тот же `.env` и следующие команды:
+
+```bash
+export DATABASE_URL=sqlite:///./checkpoint4.sqlite3
+alembic upgrade head
+python -m checkpoint_api.seed
+uvicorn checkpoint_api.main:create_app --factory
+```
+
 ## Чекпойнт 3 — первые модели
 
 В [ML.ipynb](ML.ipynb) сравнили ridge и небольшую нейросеть для выбора одного уточняющего вопроса. Поисковик получает записанный ответ с вероятностью ½. Измеряем NDCG@10 выбранного вопроса на 186 темах Qulac и 39 дополнительных темах ClariQ.
@@ -73,6 +129,8 @@ python eda/build_eda.py
 ```text
 EDA.ipynb       — анализ данных, графики и выводы
 ML.ipynb        — первые модели и выводы чекпойнта 3
+checkpoint_api/ — FastAPI, схемы, модель и работа с БД
+migrations/     — миграции Alembic
 ml/             — код и данные для повторения чекпойнта 3
 eda/            — сборка EDA и зависимости
 experiments/    — код экспериментов и проверки
